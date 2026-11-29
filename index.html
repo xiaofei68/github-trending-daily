@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="GitHub 热门项目日报 2026-11-28：instagram-agent-skill 账号与仓库今晨 404（昨日月榜第 7 位、停更 76 天仍惯性收星）、Claude-BugHunter 九连霸日榜口径首次止跌但 24h 净增回落、n8n 官方个人 agent nod 周增 +259 加速、t3code 月增八连涨破 5.1 万但 issue 三连升、三榜零更替（日榜第九日 / 月榜第四日）、44 项全部经 GitHub API 核实、技术趋势与创业机会">
-<title>🔥 GitHub 热门项目日报｜2026-11-28</title>
+<meta name="description" content="GitHub 热门项目日报 2026-11-29：instagram-agent-skill 昨日 404 今晨 API 恢复（10,150★、仍 1 贡献者）、Claude-BugHunter 十连霸但 24h 净增三连降 +1,249 且今晨恢复 push、nod 周增二连升 +271 成周榜唯一连续加速项、app-store-compliance 日榜最大加速 +378、三榜零更替（日榜第十日 / 周榜第二日 / 月榜第五日）、44 项全部经 GitHub API 核实、技术趋势与创业机会">
+<title>🔥 GitHub 热门项目日报｜2026-11-29</title>
 <style>
   :root{
     --bg:#f5f6f8; --card:#ffffff; --ink:#1f2328; --sub:#57606a; --line:#e4e7eb;
@@ -84,27 +84,27 @@
 </head>
 <body>
 <div class="hero">
-  <h1>🔥 GitHub 热门项目日报｜2026-11-28</h1>
-  <div class="sub">星期六 · 数据抓取 09:15–09:35（北京时间）· 三榜单去重 44 项全部经 GitHub API 核实</div>
+  <h1>🔥 GitHub 热门项目日报｜2026-11-29</h1>
+  <div class="sub">星期日 · 数据抓取 09:15–09:35（北京时间）· 三榜单去重 44 项全部经 GitHub API 核实</div>
   <div class="stats">
     <span>日榜 16 项</span><span>周榜 15 项</span><span>月榜 19 项</span>
-    <span>三榜零更替</span><span>instagram-agent-skill 今晨 404</span><span>BugHunter 九连霸</span><span>nod 周增 +259</span><span>t3code 月增八连涨</span>
+    <span>三榜零更替（日榜第十日）</span><span>instagram-agent-skill 复活</span><span>BugHunter 十连霸</span><span>nod 周增二连升</span><span>app-store-compliance 日榜最大加速</span>
   </div>
 </div>
 <div class="wrap">
 
 <section>
   <div class="sec-head"><h2>📌 今日五大信号</h2></div>
-  <div class="trend alert"><b>① 昨日还在月榜第 7 位的 instagram-agent-skill，今晨账号与仓库同时 404——「惯性收星」的终局来了</b>
-  <a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> 昨日报告的标注是「停更 75 天、仅 1 贡献者、月增仍 +6,511——惯性收星典型」。今日 09:26 API 仍返回 ★9,881（月榜 +6,548、仍在榜），<b>09:30 起仓库端点、账号端点、网页同时 404</b>，而 Trending 月榜页面仍在展示它、GitHub 搜索索引仍显示 ★9,883。三种可能无法区分：账号删除、被封禁、或设为私密画像；<b>改名已可排除</b>（GitHub 对改名的账号/仓库保留 301 重定向，今日无跳转）。事实层面只确认一点：一个 9,881 星、月增 6,548 的技能仓，在任何 warning 的情况下从公开互联网消失了。对依赖它的工作流来说，这不是「热度退潮」，是「依赖断了」。</div>
-  <div class="trend"><b>② Claude-BugHunter 九连霸：日榜口径首次止跌回升，但 24h API 净增继续回落；fork 增速快于 star</b>
-  <a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter</a> 日榜第一连续第 9 天，「stars today」四连降后首次回升（+1,597→<b>+1,608</b>，+11）；但 24h API 净增 +1,581→<b>+1,492</b> 继续回落。总星 24,623→<b>26,115</b>，月增 18,637→<b>+20,246</b>（+1,609，仍在加速）。更值得注意的是 fork 2,507→<b>2,688</b>（24h +181，+7.2%），明显快于 star 增速（+6.0%）——「clone 下来在用」的信号强于「看了点赞」。工程面：7 日 66 PR（昨 61）/ 18 个新 issue / 31 commits，但 <b>11-27 12:27 之后无 push</b>，贡献者 21 已连续多日未变。</div>
-  <div class="trend"><b>③ nod 周增 +259（+22%）：n8n 官方「有自己电脑的个人 agent」入场第三日加速，昨日连发三个版本</b>
-  <a href="https://github.com/n8n-io/nod">n8n-io/nod</a> 周增 1,165→<b>1,424</b>，24h 净增 +324（4,011→4,335★），是周榜 15 项里唯一「日环比加速且幅度显著」的项目（obsidian-skills +246 次之）。工程节奏极快：昨日 <b>v0.10.1 / 0.10.2 / 0.10.3 三连发版</b>，7 日 250 PR / 48 个新 issue / 100+ commits，51 位贡献者。README 自述「research preview」，macOS 14+ 正式支持、Windows 11 与 Linux x64 预览，ChatGPT Plus/Pro 或自备 key 即可用，Apache-2.0 + OpenSSF Best Practices 徽章。它和 t3code（控制面）、OpenMausBot（带虚拟机的 Grok Bot 开源替代）、agent-browser（浏览器 CLI）同框——「agent 运行时」这一层正在被填满。</div>
-  <div class="trend"><b>④ 周六大盘：日榜 16 项 12 跌 4 升，跌幅比周五收窄；但「热星冷仓」的背离在加深</b>
-  回升的 4 项：<a href="https://github.com/obra/superpowers">superpowers</a> +68（+8%，日榜最大相对反弹）、BugHunter +11、<a href="https://github.com/google-labs-code/stitch-skills">stitch-skills</a> +2、<a href="https://github.com/Tracer-Cloud/opensre">opensre</a> +1。回落的 12 项里跌幅最大的是 diagram-design（955→725，-24%）、firecrawl（1,046→822，-21%）。周五 16/16 全跌，周六 12/16——周末退潮形态，不代表基本面。但三条「结构性」注脚要单独看：<b>superpowers 默认分支仍停在 11-03（25 天）</b>，今日事件流只有 star/fork、无新 push（pushed_at 仍为 11-26 19:33）；<a href="https://github.com/HKUDS/CLI-Anything">CLI-Anything</a> 连续第 8 日无 push，且经复核 <b>默认分支 main 最近提交是 09-22（67 天）</b>——26 个分支上 7 日 55 个 PR、默认分支零合并；stitch-skills 11-25 起已 3 日无 push。</div>
-  <div class="trend"><b>⑤ t3code 月增八连涨破 5.1 万，但 24h 净增四连降、issue 三连升；OpenMausBot issue 首次回落</b>
-  <a href="https://github.com/pingdotgg/t3code">t3code</a> 月增 50,354→<b>+51,428</b>，总星 80,977→<b>82,205</b>，贡献者 1,396→1,407（+11），昨夜两个 nightly（v0.1.14-nightly.20261127），push 今晨 09:23。三条压力线：24h 净增 +1,496→<b>+1,228</b> 四连降；open issue 3,828→<b>3,885</b>（+57）三连升；7 日 PR 2,616→<b>2,791</b>（+175）、新 issue 1,279→1,261。对照组：<a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a> open issue 1,428→<b>1,373</b>（-55）本期首次回落、贡献者 +10 至 356、月增 +310 续升；<a href="https://github.com/yetone/magpie">magpie</a> 5,270→<b>5,360</b>（+90）五连恶化、7 日仍 0 PR；<a href="https://github.com/we-promise/sure">sure</a> 1,189→1,182（-7）首次回落。</div>
+  <div class="trend alert"><b>① 昨日 09:30 起 404 的 instagram-agent-skill，今晨 API 与事件流全部恢复正常——「依赖断了」修正为「断线重连」，但供应链风险没变</b>
+  <a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> 今日 API 返回 ★10,150（昨 09:26 为 9,881，24h +269）、1,681 forks、75 open issues、贡献者仍 1 人、默认分支最近提交 09-13（停更 77 天）。账号端点正常（2025-01 注册、25 个公开仓），仓库事件流从今日 01:01（北京时间）起已有持续的 star / fork 事件。恢复的确切时刻无法确认（事件流只保留最近 100 条，最早一条已是今日 01:01），404 原因（临时封禁后申诉 / 误判恢复 / 私密后改回 / 平台故障）仍不可区分。事实层面：一个 1 万星、月增 6,628 的技能仓，在无任何通知的情况下消失了不到 16 小时又回来了。昨日「依赖断了」的判断今天修正为「依赖中断了不到 16 小时」——但「可用性不受你控制」这件事没变。</div>
+  <div class="trend"><b>② Claude-BugHunter 十连霸：日榜口径回落 -241、24h 净增 +1,249 三连降，但今晨恢复 push、7 日 PR +14——热度在退、工程在回暖</b>
+  <a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter</a> 日榜第一连续第 10 天。「stars today」+1,608→<b>+1,367</b>（-241），昨日单日反弹后再度回落；24h API 净增 +1,492→<b>+1,249</b>（1,581→1,492→1,249 三连降）。总星 26,115→<b>27,364</b>，月增 20,246→<b>+21,662</b>（+1,416，仍在加速，是月榜 Top 10 里唯一加速项）。工程面转暖：11-27 12:27 后停推的仓库在<b>今晨 06:47 恢复 push</b>（默认分支新提交），7 日 PR 66→80（+14，24h 新开 21 个）/ 22 个新 issue / 35 commits；fork 2,688→<b>2,846</b>（24h +158，+5.9%），与 star 增速（+6.0%）持平——「clone 下来在用」的信号仍在；21 位贡献者未变。</div>
+  <div class="trend"><b>③ nod 周增二连升 +271（+19%）：周榜唯一连续加速项，24h 净增 +540（昨 +324）、fork +11%；obsidian-skills 二连升 +229 但工程面几乎为零</b>
+  <a href="https://github.com/n8n-io/nod">n8n-io/nod</a> 周增 1,165→1,424→<b>1,695</b>，入场第四日连续第二日加速；24h 净增 <b>+540</b>（4,335→4,875★，较昨 +324 再 +67%）；fork 653→726（+73，+11.2%）与 star（+12.5%）同步。工程节奏仍快：7 日 230 PR / 35 个新 issue / 100+ commits，51 位贡献者；最新版仍是 11-27 的 v0.10.3（昨日三连发后今日无新版），默认分支最近提交 11-28 02:38。周榜另一加速项 <a href="https://github.com/obsidianmd/obsidian-skills">obsidian-skills</a> 950→<b>1,179</b>（+229，+24%）：24h 净增 +291（54,339→54,630★）、fork +18，但 7 日仅 2 PR / 2 新 issue / 7 commits、push 停在 11-27 01:50——<b>品牌驱动（Obsidian 官方）而非工程驱动</b>，与 nod 是两种增长。</div>
+  <div class="trend"><b>④ 周日大盘：日榜 14 跌 2 升、周榜 13 跌 2 升、月榜 11 跌 8 升；三榜零更替（日榜第十日 / 周榜第二日 / 月榜第五日）</b>
+  日榜唯二回升：<a href="https://github.com/mjmirza/app-store-compliance">app-store-compliance</a> +530→<b>+908</b>（+378，+71%，全场最大加速；24h 净增 +710、今晨 05:17 发 v2.5.4、7 日 55 PR）和 <a href="https://github.com/toeverything/AFFiNE">AFFiNE</a> +474→+498（+24）。日榜跌幅最大：minimind -265（660→395）、diagram-design -230（725→495）、BugHunter -241。周榜除 nod / obsidian-skills 外全线回落，跌幅最大 astryx -264（周增十四连降至 2,042）、open-code-review -218（三连升后首次回落）、modern-web-guidance-src -142。月榜 8 升 11 跌：升的是 BugHunter +1,416、t3code +658、sherlock +306、stitch-skills +298、OpenMausBot +113、plannotator +113、agent-browser +91、instagram +80；跌得最深的是 DeepTutor -2,175（19,184→17,009，全场最大跌幅）、hallmark -1,764、dsh -1,374、security-audit-skill -1,295。三榜 44 项与昨日完全同一批，周末整固形态延续第三天。</div>
+  <div class="trend"><b>⑤ 高增长仓工单分化加深：magpie 六连恶化至 5,441 且 7 日 0 PR；OpenMausBot 回落一日后反弹 +113；t3code issue 增速骤减</b>
+  <a href="https://github.com/yetone/magpie">magpie</a> open issues 5,360→<b>5,441</b>（+81，六连恶化），7 日 684 个新 issue / <b>0 PR</b>（同期 100+ commits，说明维护者直接推主干不走 PR），180 位贡献者，24h 净增 +359——「只进不出」的工单黑洞。<a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a> 1,373→<b>1,486</b>（+113），昨日首次回落 -55 后立刻反弹，但 24h 新开 125 个 PR、7 日 802 PR / 236 新 issue，是全场工程节奏最快的仓。<a href="https://github.com/pingdotgg/t3code">t3code</a> 3,885→<b>3,894</b>（+9，四连升但斜率从 +57 骤降到 +9），贡献者 1,407→1,439（+32）、24h 新开 503 PR。消化方：plannotator 243→233（-10）、DeepTutor 536→525（-11）。重新上升：sure 1,182→1,194（+12，首次回落后反弹）、astryx 808→823（+15）、dsh 86→101（+15）。</div>
 </section>
 
 <section>
@@ -113,387 +113,397 @@
   <div class="card">
     <div class="p-head"><div class="rank top">1</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></div>
-      <div class="p-growth">今日 +1,608 ★（+11）· 九连霸 · 总星 26,115 · 月增 +20,246 仍加速 · 24h 净增 +1,492 回落</div>
+      <div class="p-growth">今日 +1,367 ★（-241）· 十连霸 · 总星 27,364 · 月增 +21,662 仍加速 · 24h 净增 +1,249 三连降 · 今晨恢复 push</div>
     </div></div>
-    <div class="chips"><span>Python</span><span>⭐ 26,115</span><span>2,688 forks（24h +181）</span><span>21 贡献者</span><span>建于 2026-05</span><span>push 11-27 12:27</span><span>7 日 66 PR</span></div>
+    <div class="chips"><span>Python</span><span>⭐ 27,364</span><span>2,846 forks（24h +158）</span><span>21 贡献者</span><span>建于 2026-05</span><span>push 今晨 06:47（恢复）</span><span>7 日 80 PR / 22 新 issue</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>面向 Claude Code 的漏洞挖掘与外部红队技能包：85 个 skill、16 个斜杠命令、681 份已披露报告模式（24 个漏洞大类，433 份已逐条引用可审计）、企业身份与基础设施攻击矩阵、Burp MCP 集成。</div>
-      <div class="row"><span class="lbl">为什么火：</span>把 Claude Code 变成「资深红队研究员」的最低成本路径。今日两个口径方向相反：日榜「stars today」四连降后首次回升 +11，24h API 净增 +1,581→+1,492 继续回落。真正的增量信号是 fork：24h +181（+7.2%）快于 star（+6.0%），月增 +1,609 仍在加速。7 日 66 PR / 18 个新 issue / 31 commits，但 11-27 12:27 之后无 push，21 位贡献者多日未变——「一个人维护的安全工具」这个结构性风险没变。</div>
+      <div class="row"><span class="lbl">它是什么：</span>面向 Claude Code 的漏洞挖掘与外部红队技能包：85 个 skill、16 个斜杠命令、681 份已披露报告模式（24 个漏洞大类）、企业身份与基础设施攻击矩阵、Burp MCP 集成。</div>
+      <div class="row"><span class="lbl">为什么火：</span>把 Claude Code 变成「资深红队研究员」的最低成本路径。今日两个口径同向回落：日榜 -241、24h 净增 +1,492→+1,249 三连降，周末效应叠加「热度见顶」。但工程面反向回暖：停推 41 小时后今晨 06:47 恢复 push，7 日 PR +14、fork +158（+5.9%）与 star 增速持平——「在用」的比例没有掉。月增 +1,416 仍是月榜 Top 10 里唯一加速项。</div>
       <div class="row"><span class="lbl">核心价值：</span>散落公开漏洞报告 → 结构化可复用检测模式库。</div>
       <div class="row"><span class="lbl">适合谁：</span>渗透测试工程师、红队、企业安全团队、漏洞猎人。⚠️ 仅限授权测试。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；fork 增速快于 star 是「真实使用」的正向信号，但单点维护 + 贡献者停滞决定它的上限。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期机会；fork 增速与 star 同步是「真实使用」的正向信号，但单点维护 + 贡献者 21 人多日未变决定它的上限。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span>（安全方向）/ <span class="rate">⭐⭐⭐</span>（通用）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">2</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/obra/superpowers">obra/superpowers</a></div>
-      <div class="p-growth">今日 +922 ★（+68，+8%）· 日榜最大相对反弹 · ⚠️ 默认分支停在 11-03（25 天）· 今日无新 push</div>
+      <div class="p-growth">今日 +819 ★（-103）· 总星 329,159 · ⚠️ 默认分支停在 11-04（25 天）· 昨日 push 为非主干</div>
     </div></div>
-    <div class="chips"><span>Shell</span><span>⭐ 328,326</span><span>29,182 forks</span><span>44 贡献者</span><span>默认分支最近提交 11-03</span><span>pushed_at 仍为 11-26 19:33（非主干）</span><span>7 日 15 PR / 0 commit</span></div>
+    <div class="chips"><span>Shell</span><span>⭐ 329,159</span><span>29,291 forks（24h +109）</span><span>44 贡献者</span><span>默认分支最近提交 11-04</span><span>pushed_at 11-28 13:13（非主干）</span><span>7 日 16 PR / 12 新 issue / 0 commit</span></div>
     <div class="p-body">
       <div class="row"><span class="lbl">它是什么：</span>agentic skills 框架与软件开发方法论：把「先写计划、TDD、子 agent 驱动开发、代码审查」做成可装的技能包，是「装机型资产」的典型。</div>
-      <div class="row"><span class="lbl">为什么火：</span>装机量大、口碑稳定，star 仍以每日 900 左右的速度累积。但周六 +68 的反弹改变不了结构：默认分支最近提交仍是 11-03，今日事件流只有 Watch / Fork，7 日 15 个 PR 零合并。「复活」连续两天没有默认分支证据。</div>
+      <div class="row"><span class="lbl">为什么火：</span>装机量大、口碑稳定，star 仍以每日 800 左右的速度累积，是 44 项里总星最高的项目。但结构没变：默认分支最近提交仍是 11-04（25 天），昨日 13:13 的 push 落在非主干分支，7 日 16 个 PR 零合并、12 个新 issue 无人回应。</div>
       <div class="row"><span class="lbl">核心价值：</span>把一套工程纪律变成 agent 可执行的流程。</div>
       <div class="row"><span class="lbl">适合谁：</span>重度 Claude Code / Codex 用户，想给 agent 加「工作流约束」的团队。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期方法论候选；但 25 天不动主干，装之前请 pin 版本。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">长期潜力：</span>长期方法论候选；但 25 天主干不动意味着它更像「经典教材」而非「活的项目」。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span>（学习）/ <span class="rate">⭐⭐</span>（跟踪）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">3</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> · 中文团队</div>
-      <div class="p-growth">今日 +666 ★（-80）· 总星 67,014 · ⚠️ 连续第 8 日无 push · 默认分支 main 最近提交 09-22（67 天）· 7 日 55 PR 零合并</div>
+      <div class="p-name"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></div>
+      <div class="p-growth">今日 +561 ★（-105）· 总星 67,573 · ⚠️ 连续第 9 日无 push · 默认分支 main 最近提交 09-22（68 天）· 7 日 52 PR 零合并</div>
     </div></div>
-    <div class="chips"><span>Python</span><span>⭐ 67,014</span><span>6,166 forks</span><span>144 贡献者</span><span>建于 2026-03</span><span>⚠️ push 停在 11-20</span><span>26 个分支</span><span>7 日 55 PR / 0 commit / 12 新 issue</span></div>
+    <div class="chips"><span>Python</span><span>⭐ 67,573</span><span>6,243 forks（24h +77）</span><span>144 贡献者</span><span>建于 2026-03</span><span>⚠️ push 停在 11-20</span><span>343 open issues</span><span>7 日 52 PR / 11 新 issue / 0 commit</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>「让所有软件 Agent-Native」：把任意 CLI 工具封装成 agent 可调用的接口（CLI-Hub），港大 HKUDS 出品。</div>
-      <div class="row"><span class="lbl">为什么火：</span>「万物皆可 agent 化」的叙事 + 港大团队背书，日榜连续多日前三。但今日经复核要加一条更硬的注脚：默认分支 main 的最近提交是 <b>2026-09-22</b>（67 天），11-20 的 push 不在主干；26 个分支上 7 日新开 55 个 PR、默认分支零合并、连续第 8 日无 push。star 每天还在 +666，代码已经两个多月没进主干——这是今日榜单里「热星」与「冷仓」背离最大的一项。</div>
-      <div class="row"><span class="lbl">核心价值：</span>降低「给 agent 加工具」的封装成本。</div>
-      <div class="row"><span class="lbl">适合谁：</span>做 agent 工具链的开发者、研究者；生产使用需自担维护风险。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；若主干长期冻结，热度会被「能跑通的 fork」分流。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span>（观察）/ <span class="rate">⭐⭐</span>（生产采用）</div>
+      <div class="row"><span class="lbl">它是什么：</span>港大 HKUDS 出品，「让所有软件 agent 原生」：把任意 CLI 工具包装成 agent 可调用的技能，配套 CLI-Hub 注册表。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「CLI 即技能」的品类定义者，装机量持续膨胀（fork 6,243、144 位贡献者）。但今日是连续第 9 日无 push，默认分支 main 停在 09-22（68 天），7 日 52 个 PR 全部挂在 26 个分支上零合并、11 个新 issue 无人处理、343 个 open issue——<b>社区在推、主干不动</b>的背离今天进入第三周。</div>
+      <div class="row"><span class="lbl">核心价值：</span>存量 CLI 工具 → agent 技能的通用适配层。</div>
+      <div class="row"><span class="lbl">适合谁：</span>想把内部 CLI 工具接入 agent 的开发者、工具链维护者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期机会；品类有价值，但「主干 68 天不动」意味着生产采用要自担维护风险。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span>（思路）/ <span class="rate">⭐⭐</span>（采用）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">4</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a> · 中文项目</div>
-      <div class="p-growth">今日 +660 ★（-42）· 总星 72,216 · 9,442 forks</div>
+      <div class="p-name"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a></div>
+      <div class="p-growth">今日 +395 ★（-265）· 总星 72,579 · 日榜最大跌幅 · 周末退潮不改基本面</div>
     </div></div>
-    <div class="chips"><span>Python</span><span>⭐ 72,216</span><span>9,442 forks</span><span>33 贡献者</span><span>建于 2024-07</span><span>push 11-26 16:55</span><span>7 日 9 PR / 16 commits</span></div>
+    <div class="chips"><span>Python</span><span>⭐ 72,579</span><span>9,532 forks（24h +90）</span><span>33 贡献者</span><span>建于 2024-07</span><span>push 11-26 16:55</span><span>7 日 12 PR / 4 新 issue / 11 commits</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>「两小时从 0 训出你的 64M 大模型」——极简 LLM 训练教学项目，含数据、预训练、微调、RLHF 全流程，fork 数（9,442）与 star 之比全榜最高。</div>
-      <div class="row"><span class="lbl">为什么火：</span>LLM 学习曲线最陡的那一段被它压平了；周末学习型项目周六回落 -42 属正常。11-26 16:55 有 push，7 日 9 PR / 16 commits，节奏稳定。</div>
-      <div class="row"><span class="lbl">核心价值：</span>小模型全栈训练的「可运行教材」。</div>
-      <div class="row"><span class="lbl">适合谁：</span>想理解 LLM 训练全流程的开发者、学生、研究人员。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期教学基础设施；价值不在功能而在「能跑通」。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span>（学习）</div>
+      <div class="row"><span class="lbl">它是什么：</span>两小时从 0 训出一个 64M 参数大语言模型的教学级开源项目，含数据、训练、推理全流程。</div>
+      <div class="row"><span class="lbl">为什么火：</span>LLM 入门「最小可运行样本」的心智占位，fork 9,532 是全场 fork 比例最高的项目之一（fork/star ≈ 13%，典型的「拿来跑」）。今日 -265 是周末退潮幅度最大的一项，但 7 日 12 PR / 11 commits 的工程节奏平稳。</div>
+      <div class="row"><span class="lbl">核心价值：</span>把「训练一个 LLM」从论文级降到笔记本级。</div>
+      <div class="row"><span class="lbl">适合谁：</span>LLM 入门者、教学法使用者、想做小模型微调实验的开发者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>长期教学基础设施；star 增速会随入门人群波动，但地位稳固。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">5</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/cursor/plugins">cursor/plugins</a></div>
-      <div class="p-growth">今日 +243 ★（-27）· 总星 20,013 破 2 万 · open issues 712（+5）· push 11-26 17:04</div>
+      <div class="p-growth">今日 +215 ★（-28）· 总星 20,204 · open issues 712（±0，连续多日上升后首次止升）</div>
     </div></div>
-    <div class="chips"><span>TypeScript</span><span>⭐ 20,013</span><span>2,240 forks</span><span>37 贡献者</span><span>建于 2026-01</span><span>push 11-26 17:04</span><span>7 日 40 PR / 26 commits</span><span>712 open issues</span></div>
+    <div class="chips"><span>TypeScript</span><span>⭐ 20,204</span><span>2,315 forks（24h +75）</span><span>37 贡献者</span><span>建于 2026-01</span><span>push 今晨 09:06</span><span>7 日 35 PR / 11 新 issue / 20 commits</span><span>712 open issues（±0）</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>Cursor 的插件规范与官方插件集——厂商把「技能」当成新的 API 对外发布的代表。</div>
-      <div class="row"><span class="lbl">为什么火：</span>平台信号：Cursor 用户装插件的入口就是它。总星破 2 万，但 712 个 open issue 对 37 位贡献者，消化压力是厂商官方仓里最明显的一个。</div>
-      <div class="row"><span class="lbl">核心价值：</span>观察「编辑器厂商如何做插件分发」的样本。</div>
-      <div class="row"><span class="lbl">适合谁：</span>Cursor 用户、做开发者工具分发的产品人。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期平台组件；热度取决于 Cursor 本身。</div>
+      <div class="row"><span class="lbl">它是什么：</span>Cursor 编辑器的插件规范与官方插件集，定义 AI 原生 IDE 的扩展形态。</div>
+      <div class="row"><span class="lbl">为什么火：</span>Cursor 用户基数 + 插件生态早期红利，star 稳定在每日 200 上下。今日值得记的是 open issues 712（±0）——此前连续多日上升首次止住，7 日 35 PR / 11 新 issue，push 今晨 09:06，节奏健康。</div>
+      <div class="row"><span class="lbl">核心价值：</span>AI IDE 插件的事实标准之一（与 Claude Code skills、Codex 形成三方）。</div>
+      <div class="row"><span class="lbl">适合谁：</span>Cursor 用户、想做 AI IDE 扩展的开发者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期生态位；取决于 Cursor 能否在 IDE 竞争里保住份额。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="sec-note">其他日榜项目（6–16）：</div>
-  <div class="list-row"><span class="no">6</span><span class="g">+822（-224）</span><span><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · 211,697★ · 24h +741 · 181 贡献者 · 7 日 156 PR / 84 commits · push 今晨 05:29</span></div>
-  <div class="list-row"><span class="no">7</span><span class="g">+146（-4）</span><span><a href="https://github.com/nginx/nginx">nginx/nginx</a> · 33,662★ · 148 贡献者 · 7 日 30 PR · push 昨夜 23:22 · 经典基建常驻</span></div>
-  <div class="list-row"><span class="no">8</span><span class="g">+151（-25）</span><span><a href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a> · 12,953★ · 962 贡献者（昨 956）· 7 日 216 PR / 48 新 issue · push 今晨 08:58</span></div>
-  <div class="list-row"><span class="no">9</span><span class="g">+725（-230）</span><span><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a> · 74,470★ · 24h +612 · 78 贡献者 · 7 日 15 PR · push 11-27 03:48</span></div>
-  <div class="list-row"><span class="no">10</span><span class="g">+675（-84）</span><span><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> · 76,377★ · 日榜连续第 13 天在场 · 周榜第 6</span></div>
-  <div class="list-row"><span class="no">11</span><span class="g">+311（+2）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 13,596★ · 三榜同在第五日 · ⚠️ 11-25 起 3 日无 push · 7 日 8 PR / 0 新 issue</span></div>
-  <div class="list-row"><span class="no">12</span><span class="g">+530（-32）</span><span><a href="https://github.com/mjmirza/app-store-compliance">mjmirza/app-store-compliance</a> · 7,921★ · 24h API 净增 +878（高于日榜口径，滚动窗口不同）· 10 贡献者 · 7 日 52 PR / 47 commits · push 今晨 09:01</span></div>
-  <div class="list-row"><span class="no">13</span><span class="g">+328（+1）</span><span><a href="https://github.com/Tracer-Cloud/opensre">Tracer-Cloud/opensre</a> · 16,136★ · 24h +305 · 371 贡献者 · 7 日 63 PR · push 今晨 08:56</span></div>
-  <div class="list-row"><span class="no">14</span><span class="g">+474（-51）</span><span><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a> · 79,459★ 距 8 万 541 · 294 贡献者 · 7 日 57 PR / 63 commits · push 今晨 08:31</span></div>
-  <div class="list-row"><span class="no">15</span><span class="g">+836（-53）</span><span><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">XiaoYouChR/Ghost-Downloader-3</a>（中文）· 19,860★ 距 2 万 140 · 19 贡献者 · 7 日 63 个新 issue / 27 PR / 48 commits</span></div>
-  <div class="list-row"><span class="no">16</span><span class="g">+718（-56）</span><span><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a>（中文）· 17,599★ · 13 贡献者 · 7 日 61 PR / 100+ commits · push 今晨 00:59</span></div>
+  <div class="list-row"><span class="no">6</span><span class="g">+717（-105）</span><span><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> · 212,337★ · 24h +640 · 181 贡献者 · 843 open issues（+9） · 7 日 146 PR / 85 commits · push 昨夜 21:04 · AGPL-3.0</span></div>
+  <div class="list-row"><span class="no">7</span><span class="g">+135（-11）</span><span><a href="https://github.com/nginx/nginx">nginx/nginx</a> · 33,767★ · 148 贡献者 · 7 日 30 PR · push 11-27 23:22 · release-1.31.10（11-23） · 经典基建常驻</span></div>
+  <div class="list-row"><span class="no">8</span><span class="g">+113（-38）</span><span><a href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a> · 13,044★ · 962 贡献者 · 1,225 open issues · 7 日 228 PR（24h 新开 27）/ 44 新 issue / 100+ commits · push 昨夜 20:58</span></div>
+  <div class="list-row"><span class="no">9</span><span class="g">+495（-230）</span><span><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a> · 74,948★ · 24h +478 · 78 贡献者 · 7 日 13 PR / 24 commits · push 11-27 03:48</span></div>
+  <div class="list-row"><span class="no">10</span><span class="g">+513（-162）</span><span><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> · 76,878★ · 日榜连续第 14 天在场 · 周榜第 6 · v4.8.1（11-28）</span></div>
+  <div class="list-row"><span class="no">11</span><span class="g">+293（-18）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 13,923★ · 三榜同在第六日 · ✅ 今晨 03:39 恢复 push（停推 3 日后） · 26 贡献者 · 7 日 8 PR / 1 新 issue / 16 commits</span></div>
+  <div class="list-row"><span class="no">12</span><span class="g">+908（+378）</span><span><a href="https://github.com/mjmirza/app-store-compliance">mjmirza/app-store-compliance</a> · 8,631★ · 24h +710 · <b>日榜最大加速（+71%）</b> · v2.5.4 今晨 05:16 发版 · 10 贡献者 · 7 日 55 PR / 10 新 issue / 50 commits · push 今晨 05:17</span></div>
+  <div class="list-row"><span class="no">13</span><span class="g">+272（-56）</span><span><a href="https://github.com/Tracer-Cloud/opensre">Tracer-Cloud/opensre</a> · 16,429★ · 24h +293 · 371 贡献者 · v0.1.2026.11.29 今晨 08:59 发版 · 7 日 59 PR · push 今晨 08:59</span></div>
+  <div class="list-row"><span class="no">14</span><span class="g">+498（+24）</span><span><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a> · 79,921★ 距 8 万 79 · 294 贡献者 · 7 日 62 PR / 15 新 issue / 65 commits · canary 预发布 · push 今晨 07:47</span></div>
+  <div class="list-row"><span class="no">15</span><span class="g">+654（-182）</span><span><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">XiaoYouChR/Ghost-Downloader-3</a>（中文）· <b>20,523★ 今日破 2 万</b>（昨距 140） · 24h +663 · 19 贡献者 · 7 日 64 新 issue / 27 PR · v4.6.1（11-26）</span></div>
+  <div class="list-row"><span class="no">16</span><span class="g">+513（-205）</span><span><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a>（中文）· 18,149★ · 24h +550 · 14 贡献者（+1） · 7 日 54 PR / 14 新 issue / 100+ commits · v1.6.3（11-28） · push 昨夜 23:53</span></div>
 </section>
 
 <section>
   <div class="sec-head"><h2>📈 本周最值得关注 Top 5</h2></div>
-  <div class="sec-note">按本周增量与趋势叠加排序（GitHub 周榜位次与增量排序不一致，以数据为准）。今日将 nod 提入第 3（周榜唯一显著加速项），stitch-skills 因 3 日无 push、周增 -3 降至「其他」。</div>
+  <div class="sec-note">按本周增量与趋势叠加排序（GitHub 周榜位次与增量排序不一致，以数据为准）。今日 nod 周增二连升 +271，是周榜唯一「连续加速 + 工程高节奏」同体项；obsidian-skills 二连升但工程面近乎为零，保留第 5。</div>
   <div class="card">
     <div class="p-head"><div class="rank top">1</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></div>
-      <div class="p-growth">本周 +5,072 ★（-18）· 周增王四连降但斜率趋平（5,448→5,369→5,302→5,090→5,072）· 日榜连续第 13 天</div>
+      <div class="p-growth">本周 +5,043 ★（-29）· 周增王五连降但斜率趋平（5,448→5,369→5,302→5,090→5,072→5,043）· 日榜连续第 14 天</div>
     </div></div>
-    <div class="chips"><span>Python</span><span>⭐ 76,377</span><span>6,795 forks</span><span>194 贡献者（昨 193）</span><span>建于 2026-01</span><span>push 11-27 14:30</span><span>7 日 92 PR / 87 commits</span></div>
+    <div class="chips"><span>Python</span><span>⭐ 76,878</span><span>6,875 forks（24h +80）</span><span>198 贡献者（昨 194）</span><span>建于 2026-01</span><span>push 今晨 02:29</span><span>v4.8.1（11-28）</span><span>7 日 86 PR / 14 新 issue / 79 commits</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>/last30days——「由 upvote、点赞和真金白银排序的 agent 搜索引擎」：覆盖 Reddit、X、YouTube、HN、Polymarket 与网页，输出最近 30 天某主题的真实热度摘要，支持 50+ Agent Skills 宿主。</div>
-      <div class="row"><span class="lbl">为什么火：</span>把「趋势情报」做成一个技能命令。周增王四连降但昨夜只 -18（-0.4%），仍是第二名的 1.6 倍——动量仍在，高位整固期。贡献者 193→194，7 日 PR 89→92。</div>
-      <div class="row"><span class="lbl">核心价值：</span>用社区行为数据替代编辑推荐，研究选题/市场验证的效率工具。</div>
-      <div class="row"><span class="lbl">适合谁：</span>内容创作者、产品经理、投资人、情报分析师。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；数据源依赖是天花板。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">它是什么：</span>AI agent 技能：跨 Reddit / X / YouTube / HN / Polymarket 与网页做「最近 30 天」主题研究，再合成有出处的摘要。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「让 agent 自己查资料」是最高频的 agent 需求之一，它把这件事做成了一个可装技能；周增连续六天居首但增量五连降，是「稳态头部」而非「爆发项」。今日贡献者 +4（198）、v4.8.1 昨日发版、push 今晨 02:29，工程节奏稳定。</div>
+      <div class="row"><span class="lbl">核心价值：</span>时间盒 + 多源 + 出处约束的 agent 研究范式。</div>
+      <div class="row"><span class="lbl">适合谁：</span>内容研究者、投资 / 市场分析、需要「带出处的简报」的任何人。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期机会；形态会被各 agent 平台原生吸收，先发优势在于「来源约束」的品牌。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">2</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></div>
-      <div class="p-growth">本周 +3,169 ★（-60）· 增量第二 · 月增 8,708（+300）续升 · 24h +369 · 周月双在</div>
+      <div class="p-growth">本周 +3,065 ★（-104）· 增量第二 · 月增 9,025（+317）续升 · 24h +400 · 周月双在 · v4.27.0 今晨发版</div>
     </div></div>
-    <div class="chips"><span>Python</span><span>⭐ 11,905</span><span>985 forks</span><span>22 贡献者（昨 21）</span><span>建于 2026-09</span><span>push 今晨 09:06</span><span>7 日 95 PR / 100+ commits / 43 新 issue</span></div>
+    <div class="chips"><span>Python</span><span>⭐ 12,305</span><span>1,019 forks（24h +34）</span><span>22 贡献者</span><span>建于 2026-09</span><span>push 今晨 06:49</span><span>v4.27.0</span><span>7 日 91 PR（24h 新开 11）/ 27 新 issue / 100+ commits</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>「coding agent 的本地视频编辑器」：42 个 FFmpeg 工具带机器可读契约 + MCP server，面向 Claude Code / Cursor / Codex；剪切、字幕、拼接等操作可被 agent 直接调用。</div>
-      <div class="row"><span class="lbl">为什么火：</span>周增 -60 但月增 +300 续升，24h 净增 +369，7 日 PR 76→95——周月双在且工程节奏在加快，是本周「增量前十里唯一 PR 数明显上升」的项目。</div>
-      <div class="row"><span class="lbl">核心价值：</span>把视频编辑从「GUI 操作」变成「agent 可调用的工具」。</div>
-      <div class="row"><span class="lbl">适合谁：</span>做 AI 视频产品的开发者、内容自动化团队。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；与 hyperframes（渲染）、autoclip（出片）构成三层工具链。</div>
+      <div class="row"><span class="lbl">它是什么：</span>给 coding agent 用的本地视频编辑器：42 个 FFmpeg 工具 + 机器可读合约 + MCP server，剪切 / 字幕 / 重构图 / 响度 / 平台导出，无云无 key。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「AI 视频剪辑」需求爆发而现有工具都要订阅，它给了 agent 一条零成本本地路径。周增 -104 回落但月增 +317 续升、24h +400；24h 新开 11 个 PR、v4.27.0 今晨发版，是 44 项里版本迭代最密的之一。</div>
+      <div class="row"><span class="lbl">核心价值：</span>FFmpeg 的复杂参数 → agent 可调用的结构化工具。</div>
+      <div class="row"><span class="lbl">适合谁：</span>做短视频 / 播客切片的开发者、内容团队、想给 agent 加视频能力的工具作者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期基础设施候选；「本地优先 + 无 key」是明确的差异化。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">3</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/n8n-io/nod">n8n-io/nod</a> 🆕 本周提入</div>
-      <div class="p-growth">本周 +1,424 ★（+259，+22%）· 周榜最大加速 · 24h +324 · 昨日连发三版（v0.10.1–0.10.3）· GitHub 周榜第 4</div>
+      <div class="p-name"><a href="https://github.com/n8n-io/nod">n8n-io/nod</a></div>
+      <div class="p-growth">本周 +1,695 ★（+271，+19%）· 周增二连升 · 周榜唯一连续加速 · 24h +540（昨 +324）· GitHub 周榜第 4</div>
     </div></div>
-    <div class="chips"><span>TypeScript</span><span>⭐ 4,335</span><span>653 forks</span><span>51 贡献者</span><span>Apache-2.0</span><span>n8n 官方 · research preview</span><span>push 今晨 09:19</span><span>7 日 250 PR / 48 新 issue / 100+ commits</span></div>
+    <div class="chips"><span>TypeScript</span><span>⭐ 4,875</span><span>726 forks（24h +73，+11%）</span><span>51 贡献者</span><span>Apache-2.0</span><span>n8n 官方 · research preview</span><span>建于 2026-09</span><span>pushed_at 11-28 23:06</span><span>最新 v0.10.3（11-27）</span><span>7 日 230 PR / 35 新 issue / 100+ commits</span><span>133 open issues</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>n8n 出品的开源「有自己电脑的个人 agent」——在本机运行、模型自选，在真实网站上追发票、准备通话、取消试用订阅，<b>行动前先征得同意</b>。macOS 14+ 正式支持，Windows 11 / Linux x64 预览；ChatGPT Plus/Pro 或自备 API key。</div>
-      <div class="row"><span class="lbl">为什么火：</span>n8n 主仓 212K 星的社区势能 + 「个人 agent 替你跑腿」叙事 + 研究预览期的高频发版（昨日三版）。入场第三日周增 +259，7 日 250 PR——是本周榜单里唯一「日环比显著加速」的项目。</div>
-      <div class="row"><span class="lbl">核心价值：</span>把 agent 从「聊天」推进到「在本机替你操作真实网站」，且默认「先问再做」。</div>
-      <div class="row"><span class="lbl">适合谁：</span>重度自动化用户、n8n 用户、想做个人 agent 产品的创业者。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；research preview 阶段，平台支持与安全边界是关键变量。注意：它和 t3code 是两种路线——nod 是「agent 自己有电脑」，t3code 是「你管多个 agent」。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">它是什么：</span>n8n 出品的「有自己电脑的个人 agent」：在本机跑、自选模型，追发票 / 准备通话 / 取消订阅，在真实网站上操作，<b>行动前先问你</b>。跨 Gmail / Calendar / Slack / Notion 与网页。</div>
+      <div class="row"><span class="lbl">为什么火：</span>入场第四日连续第二日加速（1,165→1,424→1,695），24h +540 比昨日再 +67%，fork +11% 与 star 同步——不是「看一眼」而是「装上跑」。工程面：7 日 230 PR、100+ commits、51 位贡献者，macOS 14+ 正式支持、Windows 11 / Linux 预览，Apache-2.0 + OpenSSF Best Practices。它和 t3code（控制面）、OpenMausBot（带虚拟机）同框——「agent 运行时」层正在被填满。</div>
+      <div class="row"><span class="lbl">核心价值：</span>「个人 agent + 审批门」的产品定义：能力与边界一起交付。</div>
+      <div class="row"><span class="lbl">适合谁：</span>n8n 用户、想试个人 agent 的开发者、研究 agent 权限模型的产品人。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期机会偏乐观；有 n8n 的品牌与分发，但 research preview 阶段、4,875 星的体量还小。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span>（观察）/ <span class="rate">⭐⭐⭐</span>（现在采用）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">4</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> · 阿里官方</div>
-      <div class="p-growth">本周 +2,335 ★（+51）· 周增二连升 · GitHub 周榜第 5 · 56,902★ · 24h +250</div>
+      <div class="p-name"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></div>
+      <div class="p-growth">本周 +2,117 ★（-218）· 周增三连升后首次回落 · GitHub 周榜第 5 · 24h +184 · ⚠️ 3 日无 push</div>
     </div></div>
-    <div class="chips"><span>Go</span><span>⭐ 56,902</span><span>4,704 forks</span><span>234 贡献者（昨 233）</span><span>建于 2026-05</span><span>Apache-2.0</span><span>push 11-26 10:19</span><span>7 日 74 PR / 28 commits / 30 新 issue</span><span>362 open issues</span></div>
+    <div class="chips"><span>Go</span><span>⭐ 57,086</span><span>4,722 forks（24h +18）</span><span>234 贡献者</span><span>建于 2026-05</span><span>Apache-2.0</span><span>⚠️ push 停在 11-26 10:19（3 日）</span><span>7 日 70 PR / 26 新 issue / 20 commits</span><span>369 open issues（+7）</span><span>v1.14.4（11-26）</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>阿里开源的混合架构代码审查工具：确定性流水线 + LLM Agent，输出精确到行级的评论；README 直接点名纯语言驱动技能的三个痛点（漏审、行号漂移、质量抖动）。</div>
-      <div class="row"><span class="lbl">为什么火：</span>「代码不出域」的企业刚需 + 大厂规模化验证。周增 +51 二连升，24h +250，贡献者 +1；但 11-26 10:19 之后无 push（2 天），362 个 open issue 需要关注。</div>
-      <div class="row"><span class="lbl">核心价值：</span>企业落地确定性最高的 AI 代码审查——「确定性 × Agent」架构代表。</div>
-      <div class="row"><span class="lbl">适合谁：</span>企业工程效能团队、CTO、需要私有化审查的中型团队。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期基础设施候选；国内 DevOps 集成是它的空白位。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">它是什么：</span>阿里开源的混合架构代码审查：确定性流水线 + LLM Agent，行级精准评论，内置多语言规则（NPE / 线程安全 / XSS / SQL 注入），兼容 OpenAI / Anthropic 端点。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「代码不出域」的 AI 审查是企业刚需，阿里背书 + Go 单体部署降低了试用门槛。今日周增 -218 是三连升后首次回落，push 停在 11-26（3 日）、默认分支最近提交 11-25，open issue +7 至 369——<b>热度与工程节奏同时放缓</b>，需要看周一是否恢复。</div>
+      <div class="row"><span class="lbl">核心价值：</span>规则引擎（确定性）+ LLM（语义）的双层审查，可私有化。</div>
+      <div class="row"><span class="lbl">适合谁：</span>中大型企业的工程效能 / 安全团队、需要合规留痕的代码审查场景。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>长期基础设施候选；确定性最高的一条线，但要看它能否从「审查工具」长成「审查平台」。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span>（企业落地）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">5</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a></div>
-      <div class="p-growth">本周 +950 ★（+246，+35%）· 入场次日即加速 · 24h +315 · 仅 5 个 open issue</div>
+      <div class="p-growth">本周 +1,179 ★（+229，+24%）· 周增二连升（入场次日 +246、第三日 +229）· 24h +291 · 仅 6 个 open issue</div>
     </div></div>
-    <div class="chips"><span>Shell</span><span>⭐ 54,339</span><span>3,867 forks</span><span>28 贡献者</span><span>MIT</span><span>Obsidian 官方</span><span>建于 2026-01</span><span>push 11-27 01:50</span><span>7 日 1 PR / 7 commits</span></div>
+    <div class="chips"><span>Shell</span><span>⭐ 54,630</span><span>3,885 forks（24h +18）</span><span>28 贡献者</span><span>MIT</span><span>Obsidian 官方</span><span>建于 2026-01</span><span>⚠️ push 停在 11-27 01:50</span><span>v1.2.3（11-26）</span><span>7 日 2 PR / 2 新 issue / 7 commits</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>Obsidian 官方按 agentskills.io 规范做的技能包：教 agent 读写 Obsidian 与开放格式（Markdown、Bases、JSON Canvas）；已是 Claude / ChatGPT / Cursor / Grok Bot / Hermes / Kiro 的官方插件。</div>
-      <div class="row"><span class="lbl">为什么火：</span>入场周榜次日周增 +246（+35%），24h +315——「工具厂商官方技能化」的最新样本在加速。仅 5 个 open issue、7 日 1 PR：官方仓稳定但节奏慢，热度来自分发而非迭代。</div>
-      <div class="row"><span class="lbl">核心价值：</span>一个本地优先的笔记软件选择用开放技能标准而非私有 API 对 agent 开放。</div>
-      <div class="row"><span class="lbl">适合谁：</span>Obsidian 用户、观察「技能成为新 API」趋势的产品人。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期平台组件；作为趋势信号的价值大于工具本身。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span>（Obsidian 用户）/ <span class="rate">⭐⭐⭐⭐⭐</span>（趋势观察）</div>
+      <div class="row"><span class="lbl">它是什么：</span>Obsidian 官方的 Agent Skills：教 agent 使用 Obsidian 与开放格式（Markdown / Bases / JSON Canvas）。</div>
+      <div class="row"><span class="lbl">为什么火：</span>Obsidian 百万级用户 + 「官方下场做技能」的信号意义，入场第三日连续第二日加速（+246 → +229），24h +291。但工程面近乎为零：7 日 2 PR / 2 新 issue / 7 commits，仅 6 个 open issue——这是「品牌驱动」而非「工程驱动」的增长，与 nod 形成对照。</div>
+      <div class="row"><span class="lbl">核心价值：</span>把「本地优先的知识库」接入 agent 生态的官方桥。</div>
+      <div class="row"><span class="lbl">适合谁：</span>Obsidian 重度用户、做知识管理的开发者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期生态位；star 存量会很高，但「技能本身」的技术壁垒不高。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="sec-note">其他周榜项目：</div>
-  <div class="list-row"><span class="no">2</span><span class="g">+2,616（-3）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 13,596★ · 三榜同在第五日 · 三线：日 +311 / 周 2,616 / 月 4,912（+303）· ⚠️ 11-25 起 3 日无 push · 7 日 8 PR</span></div>
-  <div class="list-row"><span class="no">3</span><span class="g">+2,008（-201）</span><span><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a> · 11,462★ · 四连降 · 83 贡献者（昨 81）· 403 open issues · Chrome/Edge/Firefox/MDN 四方共建</span></div>
-  <div class="list-row"><span class="no">1</span><span class="g">+1,596（-35）</span><span><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a> · GitHub 周榜位次第一 · 月增 5,746（+145）五连涨 · 229 贡献者（昨 223）· 7 日 299 PR / 60 新 issue · 243 open issues · push 今晨 09:21</span></div>
-  <div class="list-row"><span class="no">10</span><span class="g">+2,306（-213）</span><span><a href="https://github.com/meta/astryx">meta/astryx</a> · 周增十三连降 · 33,539★ · 153 贡献者（昨 151）· 7 日 697 PR / 92 新 issue · 808 open issues · push 今晨 09:10</span></div>
-  <div class="list-row"><span class="no">12</span><span class="g">+1,375（-55）</span><span><a href="https://github.com/we-promise/sure">we-promise/sure</a> · 18,220★ · Ruby 个人财务应用 · 499 贡献者（昨 492）· open issues 1,189→1,182 首次回落 · 7 日 329 PR / 129 新 issue</span></div>
-  <div class="list-row"><span class="no">8</span><span class="g">+1,332（-49）</span><span><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a> · 8,730★ · 49 贡献者 · 7 日 61 PR / 100+ commits · 非信号服务，强调风控与交易日志</span></div>
-  <div class="list-row"><span class="no">14</span><span class="g">+1,280（-545）</span><span><a href="https://github.com/dream-num/univer">dream-num/univer</a>（中文，DreamNum）· 周榜最大跌幅（-30%）· 八连降 · 32,060★ · 94 贡献者 · 7 日 74 PR</span></div>
-  <div class="list-row"><span class="no">9</span><span class="g">+1,185（-84）</span><span><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a> · 继续回落（2,966→1,753→1,421→1,269→1,185）· 21,951★ · 195 贡献者 · 633 open issues · AG-UI 1.0 规范已冻结</span></div>
-  <div class="list-row"><span class="no">7</span><span class="g">+1,150（-25）</span><span><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a> · 八连降 · 59,634★ · 181 贡献者 · 7 日 53 PR</span></div>
-  <div class="list-row"><span class="no">11</span><span class="g">+296（-29）</span><span><a href="https://github.com/pookjw/HermesEnabler">pookjw/HermesEnabler</a> · 2,580★ · 13 贡献者 · ⚠️ push 停在 11-19（9 天）· 在任何 Apple Watch 启用 Hermès 表盘 · 本期唯一非 AI 项目</span></div>
+  <div class="list-row"><span class="no">1</span><span class="g">+1,487（-109）</span><span><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a> · GitHub 周榜位次第一 · 但 24h 净增仅 +135（周榜头名里的最低速） · 月增 5,859（+113）六连涨 · 231 贡献者（昨 229） · open issues 243→233（-10） · 7 日 282 PR（24h 新开 31）/ 57 新 issue / 100+ commits · v0.29.7 · push 今晨 09:18</span></div>
+  <div class="list-row"><span class="no">2</span><span class="g">+2,587（-29）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 13,923★ · 三榜同在第六日 · 三线：日 +293 / 周 2,587 / 月 5,210（+298） · ✅ 今晨恢复 push · 26 贡献者 · 7 日 8 PR</span></div>
+  <div class="list-row"><span class="no">3</span><span class="g">+1,866（-142）</span><span><a href="https://github.com/GoogleChrome/modern-web-guidance-src">GoogleChrome/modern-web-guidance-src</a> · 11,627★ · 24h +165 · 83 贡献者 · 404 open issues（+1） · 7 日 30 PR / 20 新 issue · Chrome/Edge/Firefox/MDN 四方共建</span></div>
+  <div class="list-row"><span class="no">7</span><span class="g">+1,105（-45）</span><span><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a> · 九连降 · 59,730★ · 181 贡献者 · 7 日 51 PR · push 今晨 09:06</span></div>
+  <div class="list-row"><span class="no">8</span><span class="g">+1,279（-53）</span><span><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a> · 8,846★ · 49 贡献者 · 7 日 63 PR（24h 新开 11）/ 22 新 issue / 100+ commits · 非信号服务，强调风控与交易日志</span></div>
+  <div class="list-row"><span class="no">9</span><span class="g">+1,105（-80）</span><span><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a> · 继续回落（…→1,269→1,185→1,105）· 22,077★ · 195 贡献者 · 633 open issues（±0） · release/2026-11-27 · AG-UI 1.0 规范已冻结</span></div>
+  <div class="list-row"><span class="no">10</span><span class="g">+2,042（-264）</span><span><a href="https://github.com/meta/astryx">meta/astryx</a> · 周增十四连降 · 33,707★ · 154 贡献者 · 7 日 385 PR（24h 新开 40）/ 84 新 issue / 100+ commits · 823 open issues（+15） · v0.7.17（11-21） · push 今晨 09:19</span></div>
+  <div class="list-row"><span class="no">11</span><span class="g">+277（-19）</span><span><a href="https://github.com/pookjw/HermesEnabler">pookjw/HermesEnabler</a> · 2,607★ · 13 贡献者 · ⚠️ push 停在 11-19（10 天）· 7 日 0 PR · 在任何 Apple Watch 启用 Hermès 表盘 · 本期唯一非 AI 项目</span></div>
+  <div class="list-row"><span class="no">12</span><span class="g">+1,285（-90）</span><span><a href="https://github.com/we-promise/sure">we-promise/sure</a> · 18,343★ · Ruby 个人财务应用 · 500 贡献者 · open issues 1,182→1,194（+12，首次回落后重新上升） · 7 日 288 PR / 101 新 issue · v2026.11.30-rc.1</span></div>
+  <div class="list-row"><span class="no">14</span><span class="g">+1,163（-117）</span><span><a href="https://github.com/dream-num/univer">dream-num/univer</a>（中文，DreamNum）· 九连降 · 32,086★ · ⚠️ 24h 净增仅 +26（44 项最低） · 94 贡献者 · 7 日 69 PR / 11 新 issue / 62 commits · v1.6.2 · push 今晨 04:47</span></div>
 </section>
 
 <section>
   <div class="sec-head"><h2>🚀 本月最值得关注 Top 5</h2></div>
-  <div class="sec-note">按本月增量排序；月榜 19 项第四日零更替。⚠️ 今日月榜第 7 位 instagram-agent-skill 已 404，见「其他」。</div>
+  <div class="sec-note">按本月增量排序；月榜 19 项第五日零更替。今日将 OpenMausBot 提入第 5（月增 +113 续升、24h 新开 125 PR 为全场最快），hallmark（-1,764、停更 18 天）降至「其他」；sherlock 24,113 虽高于 OpenMausBot，但默认分支停在 11-02（27 天）。</div>
   <div class="card">
     <div class="p-head"><div class="rank top">1</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> — 月增八连涨破 5.1 万</div>
-      <div class="p-growth">本月 +51,428 ★（+1,074）· 月增八连涨 · 总星 82,205 · ⚠️ 24h 净增 +1,228 四连降 · issue 存量 3,885 三连升</div>
+      <div class="p-name"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></div>
+      <div class="p-growth">本月 +52,086 ★（+658）· 月增九连涨 · 总星 83,009 · ⚠️ 24h 净增 +804 五连降 · issue 存量 3,894 四连升但斜率骤减（+57→+9）</div>
     </div></div>
-    <div class="chips"><span>TypeScript</span><span>⭐ 82,205</span><span>14,482 forks</span><span>1,407 贡献者（昨 1,396）</span><span>建于 2026-02</span><span>push 今晨 09:23</span><span>7 日 2,791 PR / 1,261 新 issue</span><span>昨夜两个 nightly</span></div>
+    <div class="chips"><span>TypeScript</span><span>⭐ 83,009</span><span>14,620 forks（24h +138）</span><span>1,439 贡献者（昨 1,407）</span><span>建于 2026-02</span><span>push 今晨 09:18</span><span>7 日 2,950 PR（24h 新开 503）/ 1,130 新 issue</span><span>今晨 07:20 新 nightly</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>T3 Code（Theo/t3.gg 团队）——「coding agent 的开源控制面」：在你机器上跑 agent（Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro 等，走 ACP 协议），桌面/Web/手机同一视图。桌面开个任务，手机上批准下一步。</div>
-      <div class="row"><span class="lbl">为什么火：</span>月增 50,354→51,428 八连涨，总星破 8.2 万——「用你已有的订阅，不转售 token」+ 移动端审批刚需的最强兑现。三条压力线同时存在：24h 净增 +1,496→+1,228 四连降；open issue 3,828→3,885（+57）三连升；7 日 PR +175 至 2,791、新 issue 1,261。贡献者 +11、昨夜两个 nightly（v0.1.14）——工程节奏没慢，慢的是 star 斜率。</div>
-      <div class="row"><span class="lbl">核心价值：</span>agent 时代的「多端驾驶舱」；跨 agent 切换/协作；内置 git worktree 工作流。</div>
-      <div class="row"><span class="lbl">适合谁：</span>重度 AI Coding 用户、远程/移动办公开发者、管 agent 小团队的 Tech Lead。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期基础设施候选——控制面是 agent 数量增长后的必然品类。</div>
+      <div class="row"><span class="lbl">它是什么：</span>从任意电脑或手机控制 Claude Code / Codex 等 coding agent 的「控制面」：远程会话、多 agent 编排、手机端批准下一步。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「管 agent」是 agent 数量爆炸后的第一需求，它是这一品类里增长最猛的：月增九连涨至 5.2 万、贡献者 1,439（+32）、24h 新开 503 个 PR、今晨又发 nightly。三条压力线里今天有好有坏：24h 净增 +804 仍五连降（3,122→1,496→1,228→804）；open issue 四连升但斜率从 +57 骤减到 +9——<b>工单可能接近见顶</b>。</div>
+      <div class="row"><span class="lbl">核心价值：</span>agent 的「遥控器 + 仪表盘」，把本地 CLI 工具变成可远程编排的服务。</div>
+      <div class="row"><span class="lbl">适合谁：</span>同时跑多个 agent 的开发者、需要在移动端盯 agent 的团队。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>长期基础设施候选；高压增长期的第五天，看 issue 存量是否见顶是关键信号。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">2</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model">Ebony-Vinyl/dsh-our-free-model</a> · 中文项目</div>
-      <div class="p-growth">本月 +45,874 ★（-935）· 三连降（48,193→47,629→46,809→45,874）· 89,136★</div>
+      <div class="p-name"><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model">Ebony-Vinyl/dsh-our-free-model</a></div>
+      <div class="p-growth">本月 +44,500 ★（-1,374）· 四连降（47,629→46,809→45,874→44,500）· 89,805★ · 但 24h 净增 +669 仍是全场第五</div>
     </div></div>
-    <div class="chips"><span>JavaScript</span><span>⭐ 89,136</span><span>2,524 forks</span><span>47 贡献者</span><span>open issues 86（含 1 PR）</span><span>建于 2026-09-24</span><span>push 今晨 00:40</span><span>7 日 36 PR / 80 commits / 38 新 issue</span></div>
+    <div class="chips"><span>JavaScript</span><span>⭐ 89,805</span><span>2,546 forks（24h +22）</span><span>47 贡献者</span><span>open issues 86→101（+15）</span><span>建于 2026-09-24</span><span>push 今晨 09:15</span><span>7 日 18 PR / 42 新 issue / 86 commits</span><span>v2.9.2-macos-unofficial（今晨 08:57）</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>dsh 插件：README 自述「装上即可、无需登录注册或 API Key，使用 DeepSeek V4.1 Flash、Kimi K3 等前沿模型，完全免费不限量」。免费车道来源为其 README 自述，处于上游 ToS 灰区。</div>
-      <div class="row"><span class="lbl">为什么火：</span>「零成本用前沿模型」的需求烈度由月增 45,874 验证；但月增三连降累计 -2,319，24h 净增 +929。今日一个口径注脚：open issues API 为 86（搜索复核 85 issue + 1 PR），昨日报告记 239——差异原因无法确认（可能为批量关闭，也可能为昨日口径差异），不做判断。</div>
-      <div class="row"><span class="lbl">核心价值：</span>验证「模型成本」是当前 agent 用户的第一痛点。</div>
-      <div class="row"><span class="lbl">适合谁：</span>个人开发者试用；企业不建议依赖灰区车道。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>短期热点；合规风险决定其上限。</div>
+      <div class="row"><span class="lbl">它是什么：</span>dsh（DeepSeek Harness）插件：装上即可免登录、免 API key 使用 DeepSeek V4.1 Flash / Kimi K3 等前沿模型，自述「完全免费、不限量」。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「免费前沿模型」是最强钩子，月增 4.45 万位列第二，但增量四连降、open issue +15 至 101、贡献者仅 47。它的 star 获取机制需要标注：<b>点星解锁</b>——star 数不等于使用量，也不等于质量；免费车道处于 ToS 灰区。今日 v2.9.2-macos-unofficial 发版、86 commits，工程活跃。</div>
+      <div class="row"><span class="lbl">核心价值：</span>把「模型订阅」变成「插件安装」的分发实验。</div>
+      <div class="row"><span class="lbl">适合谁：</span>dsh 用户、想零成本试前沿模型的开发者（自担风险）。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>短期热点；可持续性取决于免费车道的合规性，不宜作为生产依赖。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span>（观察）/ <span class="rate">⭐⭐</span>（依赖）</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">3</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a></div>
-      <div class="p-growth">本月 +30,171 ★（-994）· 八连降 · GitHub 月榜第 2 · ⚠️ 停更 74 天（push 09-15）</div>
+      <div class="p-growth">本月 +28,876 ★（-1,295）· 四连降 · GitHub 月榜第 2 · ⚠️ 停更 75 天（push 09-15）· 仅 4 贡献者</div>
     </div></div>
-    <div class="chips"><span>JavaScript</span><span>⭐ 79,283</span><span>5,375 forks</span><span>仅 4 贡献者</span><span>⚠️ push 停在 09-15（74 天）</span><span>144 open issues（+2）</span><span>7 日 5 PR / 4 新 issue / 0 commit</span></div>
+    <div class="chips"><span>JavaScript</span><span>⭐ 79,664</span><span>5,407 forks（24h +32）</span><span>仅 4 贡献者</span><span>Cloudflare 出品</span><span>⚠️ push 停在 09-15（75 天）</span><span>145 open issues（+1）</span><span>7 日 3 PR / 2 新 issue / 0 commit</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>Cloudflare 出品的 coding-agent 多阶段安全审计技能，输出独立验证、机器可读的发现结果。</div>
-      <div class="row"><span class="lbl">为什么火：</span>Cloudflare 背书 + 安全审计刚需；但月增 43,310→30,171 八连降，默认分支停更 74 天、7 日 0 commit、仅 4 位贡献者、144 个 open issue 持续累积。24h 仍 +414——「惯性收星」的另一个样本；今日 instagram-agent-skill 的 404 提醒了这类仓的尾部风险。</div>
-      <div class="row"><span class="lbl">核心价值：</span>企业级安全审计技能的一个可用起点。</div>
-      <div class="row"><span class="lbl">适合谁：</span>安全工程师；生产使用请 fork 并 pin。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>中期机会；取决于 Cloudflare 是否恢复维护。</div>
+      <div class="row"><span class="lbl">它是什么：</span>Cloudflare 出品的多阶段安全审计 coding-agent 技能：审计发现独立验证、机器可读输出。</div>
+      <div class="row"><span class="lbl">为什么火：</span>Cloudflare 品牌 + 「安全审计」刚需，月增 2.89 万仍是月榜第 3。但它是最典型的「热星冷仓」：默认分支停在 09-15（75 天）、仅 4 位贡献者、7 日 3 PR / 0 commit，月增四连降（-1,295）。与 Claude-BugHunter（同赛道、日更、十连霸）相比，它的护城河只剩品牌。</div>
+      <div class="row"><span class="lbl">核心价值：</span>把安全审计流程做成 agent 可执行的多阶段技能。</div>
+      <div class="row"><span class="lbl">适合谁：</span>企业安全团队做参考实现；不建议直接依赖一个 75 天不更新的技能。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>短期热点；若 Cloudflare 不恢复维护，会被同赛道活跃项目替代。</div>
       <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">4</div><div class="p-title">
       <div class="p-name"><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a></div>
-      <div class="p-growth">本月 +28,497 ★（-869）· 高位回落 · 11.8 万星 · 24h +516 · push 今晨 03:25</div>
+      <div class="p-growth">本月 +27,494 ★（-1,003）· 高位回落 · 11.8 万星 · 24h +481 · v4.12.0 今晨发版 · push 今晨 09:13</div>
     </div></div>
-    <div class="chips"><span>Rust</span><span>⭐ 118,064</span><span>7,073 forks</span><span>68 贡献者</span><span>push 今晨 03:25</span><span>7 日 51 PR / 100+ commits / 22 新 issue</span></div>
+    <div class="chips"><span>Rust</span><span>⭐ 118,545</span><span>7,098 forks（24h +25）</span><span>68 贡献者</span><span>push 今晨 09:13</span><span>v4.12.0（今晨 06:11）</span><span>7 日 51 PR / 22 新 issue / 100+ commits</span><span>80 open issues</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>「coding agent 的设计词汇表」：用 polish / bolder / critique / audit 等指令驾驭设计质量，用 62 条确定性规则在发布前抓住 AI slop。</div>
-      <div class="row"><span class="lbl">为什么火：</span>「反 AI 味」是当下设计工具最强的叙事之一；月增回落 -869 但 24h 仍 +516、7 日 100+ commits，工程节奏健康。</div>
-      <div class="row"><span class="lbl">核心价值：</span>把设计审查从主观变成可 lint 的规则。</div>
-      <div class="row"><span class="lbl">适合谁：</span>前端/设计工程师、做 AI 生成界面的产品团队。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>长期工具候选；「确定性规则 + agent」路线代表。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">它是什么：</span>给 coding agent 的「设计词汇表」：用 polish / bolder 做风格引导、用 critique / audit 做审查，在发布前拦住 AI 味。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「反 AI slop 设计」是 agent 时代设计岗的核心焦虑，它是这一赛道里工程最活跃的一个（7 日 51 PR、100+ commits、v4.12.0 今晨发版），与 hallmark（停更 18 天）、astryx（周增十四连降）形成对照。月增 -1,003 是高位回落，但 24h +481 仍是月榜前列。</div>
+      <div class="row"><span class="lbl">核心价值：</span>把设计审美编码成 agent 可调用的词汇与规则。</div>
+      <div class="row"><span class="lbl">适合谁：</span>设计工程师、前端团队、对产出质感有要求的独立开发者。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期机会偏乐观；「设计层 skill」会随 agent 前端生成量一起增长。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">5</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a></div>
-      <div class="p-growth">本月 +24,421 ★（-2,317）· 月榜最大跌幅 · ⚠️ 停更 17 天 · GitHub 月榜页面第 1 位（排序算法不透明，增量口径为第 5）</div>
+      <div class="p-name"><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a></div>
+      <div class="p-growth">本月 +23,013 ★（+113）· 月增续升 · 总星 28,828 · 24h +270 · 今日提入第 5 · 24h 新开 125 PR 为全场最快</div>
     </div></div>
-    <div class="chips"><span>CSS</span><span>⭐ 62,103</span><span>3,413 forks</span><span>12 贡献者</span><span>Together AI 出品</span><span>⚠️ push 停在 11-11（17 天）</span><span>7 日 5 PR / 0 commit</span></div>
+    <div class="chips"><span>TypeScript</span><span>⭐ 28,828</span><span>4,098 forks</span><span>355 贡献者（昨 356）</span><span>Apache-2.0</span><span>建于 2026-08</span><span>push 今晨 06:11</span><span>v0.1.186（11-28）</span><span>7 日 802 PR / 236 新 issue / 100+ commits</span><span>open issues 1,373→1,486（+113）</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">它是什么：</span>面向 Claude Code / Cursor / Codex 的「反 AI-slop」设计技能，用真实浏览器做设计 lint。</div>
-      <div class="row"><span class="lbl">为什么火：</span>与 impeccable 同赛道的早期头部；但月增 26,738→24,421 单日 -2,317 为月榜最大跌幅，停更 17 天、7 日 0 commit。24h 仍 +449——惯性收星。</div>
-      <div class="row"><span class="lbl">核心价值：</span>设计 lint 的思路样本。</div>
-      <div class="row"><span class="lbl">适合谁：</span>观察「设计技能」赛道的产品人；使用建议转向活跃的 impeccable。</div>
-      <div class="row"><span class="lbl">长期潜力：</span>短期热点；停更仓折价在加速。</div>
-      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐</span></div>
+      <div class="row"><span class="lbl">它是什么：</span>Grok Bot 的开源替代：agent 带一台自己可用的虚拟机，在隔离环境里执行任务。</div>
+      <div class="row"><span class="lbl">为什么火：</span>「agent 自己有电脑」路线里最早成型的开源项目之一，月增 +113 续升、24h +270。工单故事今天反转：昨日首次回落 -55 后今日反弹 +113 至 1,486——但同期 24h 新开 125 个 PR、7 日 802 PR，是全场工程节奏最快的仓，issue 上升更像「改动太快」而非「无人处理」。</div>
+      <div class="row"><span class="lbl">核心价值：</span>agent 执行沙箱（VM）+ 开源 Bot 框架的二合一。</div>
+      <div class="row"><span class="lbl">适合谁：</span>研究 agent 隔离与计算机使用的开发者、想自托管 Bot 的团队。</div>
+      <div class="row"><span class="lbl">长期潜力：</span>中期基础设施候选；与 nod 同路线，比 nod 体量大、但产品化程度低。</div>
+      <div class="row"><span class="lbl">推荐指数：</span><span class="rate">⭐⭐⭐⭐</span></div>
     </div>
   </div>
   <div class="sec-note">其他月榜项目：</div>
-  <div class="list-row"><span class="no">7</span><span class="g">+6,548（+37）</span><span><b>⚠️ <a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> 今晨 404</b>（账号与仓库同时消失，09:26 API 仍为 ★9,881，09:30 起 404；删除 / 封禁 / 私密画像无法区分，改名已排除）· 月榜页面仍在展示 · 停更 76 天</span></div>
-  <div class="list-row"><span class="no">13</span><span class="g">+23,807（+479）</span><span><a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> · 118,576★ · 315 贡献者 · 月增续升 · ⚠️ 默认分支最近提交 11-01、pushed_at 11-27（非主干）· 2018 年 OSINT 老将第二春</span></div>
-  <div class="list-row"><span class="no">3</span><span class="g">+22,900（+310）</span><span><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a> · 28,558★ · 24h +384 · 356 贡献者（昨 346）· open issues 1,428→<b>1,373 首次回落</b> · 7 日 790 PR / 254 新 issue · Grok Bot 开源替代 + 虚拟机</span></div>
-  <div class="list-row"><span class="no">17</span><span class="g">+20,246（+1,609）</span><span><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> · 月增仍加速 · 月榜唯一「月增加速 + 24h 净增回落」同体</span></div>
-  <div class="list-row"><span class="no">10</span><span class="g">+19,184（-1,022）</span><span><a href="https://github.com/HKUDS/DeepTutor">HKUDS/DeepTutor</a>（中文，港大）· 63,811★ · 350 贡献者 · 7 日 129 PR / 59 新 issue / 5 commits · 536 open issues</span></div>
-  <div class="list-row"><span class="no">11</span><span class="g">+19,543（-587）</span><span><a href="https://github.com/yetone/magpie">yetone/magpie</a> · 42,542★ · 24h +509 · ⚠️ open issues 5,270→5,360 五连恶化、7 日 652 新 issue / 0 PR</span></div>
-  <div class="list-row"><span class="no">16</span><span class="g">+18,066（-226）</span><span><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · 91,539★ · 24h +652 · 157 贡献者 · 7 日 644 PR / 29 新 issue · HeyGen 官方开源 AI 视频编辑器 · push 今晨 09:22</span></div>
-  <div class="list-row"><span class="no">5</span><span class="g">+17,791（+253）</span><span><a href="https://github.com/anthropics/skills">anthropics/skills</a> · 201,529★ · 24h +475 · ⚠️ push 停在 11-16（12 天）· 17 贡献者 · 1,578 open issues（+4）· 7 日 18 PR / 0 commit</span></div>
-  <div class="list-row"><span class="no">6</span><span class="g">+17,228（-97）</span><span><a href="https://github.com/thedotmack/claude-mem">thedotmack/claude-mem</a> · 120,220★ · 24h +216 · 413 贡献者（昨 412）· 7 日 149 PR（昨 131）/ 43 新 issue · push 今晨 08:55</span></div>
-  <div class="list-row"><span class="no">14</span><span class="g">+10,462（-496）</span><span><a href="https://github.com/AgriciDaniel/claude-seo">AgriciDaniel/claude-seo</a> · 32,886★ · 24h +226 · 54 贡献者 · 7 日 25 PR / 51 commits</span></div>
-  <div class="list-row"><span class="no">19</span><span class="g">+9,765（+117）</span><span><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a> · 54,337★ · 24h +176 · 122 贡献者 · Rust 浏览器自动化 CLI · 7 日 66 PR</span></div>
-  <div class="list-row"><span class="no">18</span><span class="g">+8,708（+300）</span><span><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a> · 周月双升</span></div>
-  <div class="list-row"><span class="no">8</span><span class="g">+5,746（+145）</span><span><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a> · 15,431★ · 月增五连涨</span></div>
-  <div class="list-row"><span class="no">15</span><span class="g">+4,912（+303）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 三榜同在第五日</span></div>
+  <div class="list-row"><span class="no">1</span><span class="g">+22,657（-1,764）</span><span><a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> · GitHub 月榜页面第 1 位（排序算法不透明，增量口径已跌出前五） · 62,535★ · 12 贡献者 · Together AI 出品 · ⚠️ push 停在 11-11（18 天） · 7 日 4 PR / 0 commit · 停更仓折价继续</span></div>
+  <div class="list-row"><span class="no">5</span><span class="g">+17,984（+193）</span><span><a href="https://github.com/anthropics/skills">anthropics/skills</a> · 201,958★ · 24h +429 · ⚠️ push 停在 11-16（13 天） · 17 贡献者 · 1,590 open issues（+12） · 7 日 22 PR / 0 commit · 标准锚点，停推但惯性收星</span></div>
+  <div class="list-row"><span class="no">6</span><span class="g">+17,127（-101）</span><span><a href="https://github.com/thedotmack/claude-mem">thedotmack/claude-mem</a> · 120,439★ · 24h +219 · 412 贡献者 · 7 日 142 PR / 38 新 issue / 100+ commits · v17.0.2 · push 今晨 07:42</span></div>
+  <div class="list-row"><span class="no">7</span><span class="g">+6,628（+80）</span><span><a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> · <b>昨日 404、今晨恢复</b> · 10,150★ · 24h +269 · 月榜页面导流未断 · 停更 77 天 · 仍 1 贡献者 · 75 open issues · 见「五大信号 ①」</span></div>
+  <div class="list-row"><span class="no">8</span><span class="g">+5,859（+113）</span><span><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a> · 15,566★ · 月增六连涨 · 周榜头名但 24h 仅 +135</span></div>
+  <div class="list-row"><span class="no">10</span><span class="g">+17,009（-2,175）</span><span><a href="https://github.com/HKUDS/DeepTutor">HKUDS/DeepTutor</a>（中文，港大）· <b>月榜最大跌幅（-2,175）</b> · 64,023★ · 24h +212 · 350 贡献者 · 7 日 130 PR / 50 新 issue / 仅 6 commits · 525 open issues（-11） · v1.7.4（11-20）</span></div>
+  <div class="list-row"><span class="no">11</span><span class="g">+18,815（-728）</span><span><a href="https://github.com/yetone/magpie">yetone/magpie</a> · 42,901★ · 24h +359 · ⚠️ open issues 5,360→5,441（+81）六连恶化、7 日 684 新 issue / 0 PR · 180 贡献者 · v0.1.5063 · 模型订阅池化路由</span></div>
+  <div class="list-row"><span class="no">13</span><span class="g">+24,113（+306）</span><span><a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> · 118,927★ · 月增续升（+306） · 24h +351 · 315 贡献者 · 431 open issues · ⚠️ 默认分支最近提交 11-02（27 天）、pushed_at 11-28（非主干） · 2018 年 OSINT 老将第二春</span></div>
+  <div class="list-row"><span class="no">14</span><span class="g">+10,084（-378）</span><span><a href="https://github.com/AgriciDaniel/claude-seo">AgriciDaniel/claude-seo</a> · 33,100★ · 24h +214 · 54 贡献者 · 7 日 24 PR / 5 新 issue / 51 commits · v2.6.3 · push 11-26</span></div>
+  <div class="list-row"><span class="no">15</span><span class="g">+5,210（+298）</span><span><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> · 三榜同在第六日 · 月增 +298 续升 · 今晨恢复 push</span></div>
+  <div class="list-row"><span class="no">16</span><span class="g">+17,828（-238）</span><span><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · 92,114★ · 24h +575 · 158 贡献者 · 7 日 596 PR（24h 新开 44）/ 19 新 issue / 100+ commits · v0.9.104 · HeyGen 官方开源 AI 视频编辑器 · push 今晨 09:19</span></div>
+  <div class="list-row"><span class="no">17</span><span class="g">+21,662（+1,416）</span><span><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> · 月增仍加速 · 月榜 Top 10 唯一加速项 · 见「今日最火 Top 1」</span></div>
+  <div class="list-row"><span class="no">18</span><span class="g">+9,025（+317）</span><span><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a> · 月增续升 · 见「本周 Top 2」</span></div>
+  <div class="list-row"><span class="no">19</span><span class="g">+9,856（+91）</span><span><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a> · 54,489★ · 24h +152 · 122 贡献者 · Rust 浏览器自动化 CLI · 7 日 63 PR / 19 新 issue · v0.45.0 · push 11-27</span></div>
 </section>
 
 <section>
   <div class="sec-head"><h2>🏆 综合推荐 Top 5</h2></div>
-  <div class="sec-note">跨三榜综合增长、质量、可落地性与生态位得出；今日将 nod 提入第 4（本周唯一显著加速 + n8n 官方），ffmpeg-skill 让位至第 6（周月双升仍在）。</div>
+  <div class="sec-note">跨三榜综合增长、质量、可落地性与生态位得出；今日将 nod 提入第 3（周增二连升 + 24h +540 + n8n 官方），anthropics/skills 降至第 4（停推 13 天但标准锚点地位不变）。</div>
   <div class="card">
     <div class="p-head"><div class="rank top">1</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/pingdotgg/t3code">1. pingdotgg/t3code</a> — 月增八连涨破 5.1 万，「高压增长期」第三天</div>
+      <div class="p-name"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></div>
+      <div class="p-growth">月增九连涨 +52,086 · 总星 83,009 · 1,439 贡献者 · 连续第 4 天综合第一</div>
     </div></div>
+    <div class="chips"><span>月榜第 4（增量第 1）</span><span>24h +804</span><span>7 日 2,950 PR</span><span>issue 3,894（+9）</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">为什么推荐：</span>月增八连涨至 +51,428、总星 82,205、1,407 贡献者、7 日 2,791 PR、昨夜两个 nightly——仍是「管 agent」品类唯一被市场定价的冠军。24h 净增四连降 + issue 三连升，是观察「高增长开源仓如何处理工单债务」的最好样本。</div>
-      <div class="row"><span class="lbl">最大价值：</span>把散落各家的 agent 收进一个多端驾驶舱；ACP 协议路线押注开放性。</div>
-      <div class="row"><span class="lbl">最大风险：</span>增长斜率放缓（+1,496→+1,228）与 issue 积压（3,885）同时发生；各 agent 厂商自建官方移动端的挤压；nod 等「agent 自带运行时」路线可能绕过控制面。</div>
-      <div class="row"><span class="lbl">适合谁：</span>重度 AI Coding 用户；想做 agent 周边产品的创业者（必研究对象）。</div>
-      <div class="row"><span class="lbl">投入建议：</span>装一个当日常工具；产品人重点看它的 issue 分流与移动端审批设计。</div>
+      <div class="row"><span class="lbl">为什么推荐：</span>「管 agent」是未来 12 个月确定性最高的品类之一，它是该品类里增长、贡献者、工程节奏三项全在头部的项目；今日 issue 增速从 +57 骤降到 +9，可能是工单见顶的第一个信号。</div>
+      <div class="row"><span class="lbl">最大价值：</span>看清「agent 控制面」的产品形态——远程会话、多 agent 编排、移动端审批。</div>
+      <div class="row"><span class="lbl">最大风险：</span>24h 净增五连降 + 3,894 个 open issue；高压增长后的维护质量。</div>
+      <div class="row"><span class="lbl">适合谁：</span>多 agent 用户、想理解 agent 运维的产品人与开发者。</div>
+      <div class="row"><span class="lbl">值不值得投入：</span>值得——研究它的 issue 处理与 nightly 节奏，比看 star 更有信息量。</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">2</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/alibaba/open-code-review">2. alibaba/open-code-review</a> — 企业落地确定性最高的 AI 代码审查</div>
+      <div class="p-name"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></div>
+      <div class="p-growth">周增 2,117（-218，三连升后首次回落）· 总星 57,086 · 234 贡献者</div>
     </div></div>
+    <div class="chips"><span>周榜第 5</span><span>24h +184</span><span>369 open issues（+7）</span><span>⚠️ 3 日无 push</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">为什么推荐：</span>周增 +51 二连升、24h +250、234 贡献者、Apache-2.0；「确定性流水线 + LLM Agent」架构直接回应纯提示词技能的三个痛点。362 个 open issue 与 2 天无 push 是需要盯的信号。</div>
-      <div class="row"><span class="lbl">最大价值：</span>代码不出域的 AI 审查，配一个模型端点跑一个真实 PR 即可验证。</div>
-      <div class="row"><span class="lbl">最大风险：</span>国内流水线集成仍缺位；阿里内部场景与外部场景的差异。</div>
-      <div class="row"><span class="lbl">适合谁：</span>企业工程效能团队、CTO；想做「审查 + 合规归档」产品的创业者。</div>
-      <div class="row"><span class="lbl">投入建议：</span>半天可完成 POC；创业者研究它的确定性层如何兜底 agent。</div>
+      <div class="row"><span class="lbl">为什么推荐：</span>企业落地确定性最高的 AI 代码审查——私有化、规则 + LLM 双层、阿里背书。今日周增回落 + 3 日无 push 是需要盯的信号，看周一是否恢复。</div>
+      <div class="row"><span class="lbl">最大价值：</span>拿来就能跑的真实场景：配一个模型端点、审一个真实 PR 即可验证。</div>
+      <div class="row"><span class="lbl">最大风险：</span>从「审查工具」到「审查平台」的距离；国内 DevOps 集成仍靠社区。</div>
+      <div class="row"><span class="lbl">适合谁：</span>企业工程效能 / 安全团队、国内 DevOps 集成商。</div>
+      <div class="row"><span class="lbl">值不值得投入：</span>值得——是 44 项里最容易被企业「下周就试用」的一个。</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">3</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/elementalsouls/Claude-BugHunter">3. elementalsouls/Claude-BugHunter</a> — 九连霸的安全技能，fork 增速快于 star</div>
+      <div class="p-name"><a href="https://github.com/n8n-io/nod">n8n-io/nod</a></div>
+      <div class="p-growth">周增二连升 +271（+19%）· 24h +540 · 总星 4,875 · 51 贡献者 · 7 日 230 PR</div>
     </div></div>
+    <div class="chips"><span>周榜第 4</span><span>入场第四日</span><span>fork 24h +11%</span><span>research preview</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">为什么推荐：</span>日榜九连霸、月增 +20,246 仍在加速、fork 24h +181（+7.2%）——「在用」的信号强于「在看」。681 份可审计的披露报告模式库是实打实的内容资产。</div>
-      <div class="row"><span class="lbl">最大价值：</span>把红队经验结构化为可复用的检测模式。</div>
-      <div class="row"><span class="lbl">最大风险：</span>21 位贡献者多日未变、单点维护；11-27 中午后无 push；授权边界需要使用者自行把关。</div>
-      <div class="row"><span class="lbl">适合谁：</span>安全团队、红队、漏洞猎人（仅限授权测试）。</div>
-      <div class="row"><span class="lbl">投入建议：</span>安全从业者值得跑一遍 DVWA / Juice Shop 的公开训练场景验证效果。</div>
+      <div class="row"><span class="lbl">为什么推荐：</span>周榜唯一「连续加速 + 工程高节奏」同体的项目；n8n 官方出品给了它品牌与分发；「行动前先问你」的权限模型是个人 agent 里最务实的产品定义。</div>
+      <div class="row"><span class="lbl">最大价值：</span>观察「agent 自带电脑」路线如何定义审批、日志与回滚。</div>
+      <div class="row"><span class="lbl">最大风险：</span>research preview 阶段、体量还小（4,875★）、平台支持以 macOS 为主。</div>
+      <div class="row"><span class="lbl">适合谁：</span>想试个人 agent 的开发者、研究 agent 权限模型的产品人。</div>
+      <div class="row"><span class="lbl">值不值得投入：</span>值得观察，暂不建议生产依赖；一周内看它能否保持加速。</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">4</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/n8n-io/nod">4. n8n-io/nod</a> — 本周最清晰的加速信号：agent 自己有电脑</div>
+      <div class="p-name"><a href="https://github.com/anthropics/skills">anthropics/skills</a></div>
+      <div class="p-growth">总星 201,958 · 月增 +17,984（+193）· 24h +429 · ⚠️ 停推 13 天 · 1,590 open issues（+12）</div>
     </div></div>
+    <div class="chips"><span>月榜第 5</span><span>17 贡献者</span><span>7 日 22 PR / 0 commit</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">为什么推荐：</span>周增 +259（+22%）、昨日三连发版、7 日 250 PR、n8n 官方出品 + OpenSSF Best Practices 徽章。「在本机替你操作真实网站、行动前先问」是个人 agent 里最务实的产品定义。</div>
-      <div class="row"><span class="lbl">最大价值：</span>观察「agent 运行时 + 审批」如何做成消费级产品的最新样本。</div>
-      <div class="row"><span class="lbl">最大风险：</span>research preview 阶段；Windows / Linux 仅预览；个人 agent 在真实网站上操作的安全与责任边界尚无共识。</div>
-      <div class="row"><span class="lbl">适合谁：</span>n8n 用户、自动化重度用户、做个人 agent / 审批层产品的创业者。</div>
-      <div class="row"><span class="lbl">投入建议：</span>Mac 用户可直接装来体验「先问再做」的交互；产品人重点看它的权限模型。</div>
+      <div class="row"><span class="lbl">为什么推荐：</span>Agent Skills 开放标准的事实锚点，20 万星是整个技能生态的「基准线」；今日月增 +193 止跌。但停推 13 天、issue +12，标准仓的维护节奏落后于生态扩张。</div>
+      <div class="row"><span class="lbl">最大价值：</span>写 skill 的人应该读的「参考实现」——目录结构、frontmatter、工具描述。</div>
+      <div class="row"><span class="lbl">最大风险：</span>标准仓停更 = 生态分叉；社区已经在向 superpowers / impeccable 等第三方仓迁移。</div>
+      <div class="row"><span class="lbl">适合谁：</span>所有写 Agent Skill 的开发者。</div>
+      <div class="row"><span class="lbl">值不值得投入：</span>值得读一遍，但不值得「跟踪」——它更像规范而非项目。</div>
     </div>
   </div>
   <div class="card">
     <div class="p-head"><div class="rank top">5</div><div class="p-title">
-      <div class="p-name"><a href="https://github.com/anthropics/skills">5. anthropics/skills</a> — 20 万星后的标准锚点，月增续升但停推 12 天</div>
+      <div class="p-name"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a></div>
+      <div class="p-growth">周增 3,065（增量第二）· 月增 +317 续升 · 24h +400 · 总星 12,305 · v4.27.0 今晨发版</div>
     </div></div>
+    <div class="chips"><span>周榜第 15 / 月榜第 18</span><span>7 日 91 PR</span><span>22 贡献者</span><span>本地优先 · 无 key</span></div>
     <div class="p-body">
-      <div class="row"><span class="lbl">为什么推荐：</span>201,529★、月增 +17,791（+253）续升、24h +475——Agent Skills 事实标准的锚点位置没有改变。但 push 停在 11-16（12 天）、17 位贡献者、1,578 个 open issue：标准已经稳定，迭代在放缓。</div>
-      <div class="row"><span class="lbl">最大价值：</span>所有技能仓（obsidian / stitch / cursor / astryx）共同遵循的规范源头。</div>
-      <div class="row"><span class="lbl">最大风险：</span>规范演进若停滞，厂商官方技能仓可能分叉。</div>
-      <div class="row"><span class="lbl">适合谁：</span>所有做技能的开发者；观察标准走向的产品人。</div>
-      <div class="row"><span class="lbl">投入建议：</span>读规范而非等更新；做技能产品的话以它为兼容基线。</div>
+      <div class="row"><span class="lbl">为什么推荐：</span>周月双榜在场、月增续升、版本迭代最密（v4.27.0 今晨），「本地优先 + 无 key」在 AI 视频工具普遍订阅制的背景下是明确差异位。</div>
+      <div class="row"><span class="lbl">最大价值：</span>给 agent 加视频能力最省事的路径；与 autoclip / hyperframes 构成完整工具链。</div>
+      <div class="row"><span class="lbl">最大风险：</span>FFmpeg 封装层的壁垒不高；平台导出规范会随抖音 / TikTok 改版而失效。</div>
+      <div class="row"><span class="lbl">适合谁：</span>内容团队、短视频 / 播客开发者。</div>
+      <div class="row"><span class="lbl">值不值得投入：</span>值得试——一个下午就能在真实素材上验证。</div>
     </div>
   </div>
-  <div class="sec-note">第 6 位：<a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a>（周月双升、24h +369、7 日 95 PR）——与 nod 二选一让位，仍是「AI 视频工具链」里工程节奏最快的一项。</div>
 </section>
 
 <section>
   <div class="sec-head"><h2>📊 GitHub 技术趋势</h2></div>
-  <div class="trend alert"><b>① 技能仓的「供应链风险」从担忧变成事实：个人维护的技能仓可以在没有任何 notice 的情况下消失</b>
-  instagram-agent-skill（9,881★、月增 +6,548）今晨账号与仓库同时 404，Trending 月榜仍在给它导流。这不是孤例的「热度退潮」，而是依赖断裂：任何把它写进工作流的人，今天早上都会发现 skill 装不上了。同一周里，security-audit-skill（停更 74 天，4 贡献者）、hallmark（停更 17 天，12 贡献者）、superpowers（主干 25 天，44 贡献者）、CLI-Anything（主干 67 天）都在同一个光谱上。判断：<b>技能生态需要自己的「包管理」</b>——pin 版本、校验和、本地镜像、来源签名。厂商官方化（obsidian-skills 周增 +35%）是解法的一半，另一半是供应链治理。</div>
-  <div class="trend"><b>② 「agent 运行时」层正在被填满：从控制面到「agent 自己有电脑」</b>
-  今日同框：t3code（控制多 agent，82,205★）、nod（n8n 的个人 agent，自带电脑，周增 +259）、OpenMausBot（带虚拟机的 Grok Bot 开源替代，7 日 790 PR）、agent-browser（浏览器自动化 CLI，54,337★）、chrome-devtools-mcp（给 agent 的 DevTools）。两条路线已经分叉：<b>t3code 路线</b>是「你管多个 agent」，<b>nod 路线</b>是「agent 替你操作真实世界」。后者的核心产品问题是审批与责任边界——nod 的「asks before it acts」是目前最清晰的答案。</div>
-  <div class="trend"><b>③ 高增长仓的工单压力出现分化：有人开始消化，有人在恶化</b>
-  消化侧：OpenMausBot open issue 1,428→1,373（-55）本期首次回落、贡献者 +10；sure 1,189→1,182（-7）首次回落。恶化侧：t3code 3,828→3,885（+57）三连升、magpie 5,270→5,360（+90）五连恶化且 7 日 0 PR、cursor/plugins 707→712、anthropics/skills 1,574→1,578。判断：<b>issue 存量的斜率比 star 斜率更能预测一个仓半年后还能不能用</b>；用 agent 做 issue 去重 / 分类 / 复现 / 首次响应，是当前榜单里最直接可落地的产品方向。</div>
-  <div class="trend"><b>④ 活跃仓溢价 / 停更仓折价继续深化，计量口径再强调一次</b>
-  活跃阵营：nod 昨日三版、t3code 昨夜两个 nightly、ffmpeg-skill 7 日 95 PR（+19）、claude-mem 7 日 149 PR（+18）、hyperframes 644 PR、plannotator 299 PR / 229 贡献者（+6）。停更阵营：CLI-Anything 默认分支 09-22（67 天）+ 连续 8 日无 push + 7 日 55 PR 零合并；superpowers 主干 25 天；anthropics/skills 12 天；stitch-skills 3 天；HermesEnabler 9 天。计量口径不变：最近 push（看默认分支）+ 贡献者增速 + issue 健康度 + star 获取机制，置于 star 总数之前。</div>
-  <div class="trend"><b>⑤ 周六形态 + 三榜零更替：热度在「整固」而不是「轮动」</b>
-  日榜 16 项与昨日完全同一批（第九日零更替）、周榜 15 项首次零更替（昨日刚 +obsidian-skills）、月榜 19 项第四日零更替，三榜去重 44 项与昨日一致。日榜 12 跌 4 升，跌幅比周五（16/16 全跌）收窄。这种「零更替 + 周末整固」意味着：当前榜单反映的是一轮已成型热度的存量博弈，新项目要进榜需要新的事件驱动——下一个可能的事件源是 nod / OpenMausBot 这类「agent 运行时」的新版本。</div>
-  <div class="trend"><b>⑥ 中文 / 华人团队 8 席结构性在场，周六全部回落</b>
-  日榜 4 席（CLI-Anything / minimind / Ghost-Downloader-3 / autoclip，今日全部回落）+ 周榜 2 席（open-code-review 阿里 / univer DreamNum）+ 月榜 2 席（dsh / DeepTutor）= 8 席，与昨日口径一致。其中 CLI-Anything「主干 67 天 + 55 PR 零合并」是唯一需要警惕的结构性信号；Ghost-Downloader-3 距 2 万仅 140 星。</div>
+  <div class="trend"><b>① Agent Skills 仍是第一形态：44 项里至少 17 个是「技能仓」，覆盖安全 / 设计 / 研究 / 视频 / SEO / 交易 / 合规</b>
+  安全（<a href="https://github.com/elementalsouls/Claude-BugHunter">BugHunter</a>、<a href="https://github.com/cloudflare/security-audit-skill">security-audit-skill</a>）、方法论（<a href="https://github.com/obra/superpowers">superpowers</a>、<a href="https://github.com/HKUDS/CLI-Anything">CLI-Anything</a>）、研究（<a href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a>）、设计（<a href="https://github.com/pbakaus/impeccable">impeccable</a>、<a href="https://github.com/Nutlope/hallmark">hallmark</a>、<a href="https://github.com/cathrynlavery/diagram-design">diagram-design</a>）、视频（<a href="https://github.com/kajisho5/ffmpeg-skill">ffmpeg-skill</a>）、SEO（<a href="https://github.com/AgriciDaniel/claude-seo">claude-seo</a>）、交易（<a href="https://github.com/tradermonty/claude-trading-skills">claude-trading-skills</a>）、合规（<a href="https://github.com/mjmirza/app-store-compliance">app-store-compliance</a>）、知识库（<a href="https://github.com/obsidianmd/obsidian-skills">obsidian-skills</a>）、UI 设计（<a href="https://github.com/google-labs-code/stitch-skills">stitch-skills</a>）、Web 规范（<a href="https://github.com/GoogleChrome/modern-web-guidance-src">modern-web-guidance-src</a>）、SRE（<a href="https://github.com/Tracer-Cloud/opensre">opensre</a>）、社交（<a href="https://github.com/Jakeschincariol/instagram-agent-skill">instagram-agent-skill</a>）、标准（<a href="https://github.com/anthropics/skills">anthropics/skills</a>）。「把领域知识做成 agent 可执行的技能」已经是开源社区默认的交付形态。</div>
+  <div class="trend"><b>② 「agent 运行时」层继续被填满，nod 是本周信号</b>
+  <a href="https://github.com/pingdotgg/t3code">t3code</a>（控制面，月增 +52,086）、<a href="https://github.com/n8n-io/nod">nod</a>（agent 自带电脑，周增二连升 +271）、<a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a>（虚拟机，24h 新开 125 PR）、<a href="https://github.com/vercel-labs/agent-browser">agent-browser</a>（浏览器 CLI）、<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp</a>（DevTools MCP）、<a href="https://github.com/firecrawl/firecrawl">firecrawl</a>（知识基建）——「agent 在哪跑、怎么被授权、如何被观测」这一层正在从空白变成拥挤。nod 与 OpenMausBot 同路线但产品化程度不同：nod 先定「审批门」，OpenMausBot 先定「沙箱」。</div>
+  <div class="trend alert"><b>③ 技能供应链：昨日「断了」今日「重连」，但「热星冷仓」名单继续拉长</b>
+  instagram-agent-skill 昨日 404 → 今晨恢复（中断不到 16 小时，原因不可确认）。停更阵营今日新增一天：CLI-Anything 连续 9 日无 push（主干 68 天、7 日 52 PR 零合并）、superpowers 主干 25 天（昨日 push 落在非主干）、anthropics/skills 13 天、hallmark 18 天、security-audit-skill 75 天、HermesEnabler 10 天、sherlock 主干 27 天、open-code-review 3 日无 push。恢复阵营：stitch-skills 停推 3 日后今晨恢复、BugHunter 停推 41 小时后今晨恢复。计量口径不变：最近 push（看默认分支）+ 贡献者增速 + issue 健康度 + star 获取机制，置于 star 总数之前。</div>
+  <div class="trend"><b>④ 高增长仓的工单压力分化加深：黑洞 vs 消化</b>
+  黑洞：<a href="https://github.com/yetone/magpie">magpie</a> 5,441 open issues（六连恶化、7 日 684 新 issue / 0 PR）、t3code 3,894（+9，增速骤减）、OpenMausBot 1,486（+113 反弹）、openvino 1,225、sure 1,194（+12 反弹）。消化：plannotator -10、DeepTutor -11。magpie 是「只进不出」的极端样本：100+ commits 却 0 PR，维护者直接推主干、不走社区评审——这既是工程选择，也是社区参与的信号缺失。</div>
+  <div class="trend"><b>⑤ AI 视频工具链三层齐备，今日全部活跃推送</b>
+  <a href="https://github.com/zhouxiaoka/autoclip">autoclip</a>（一键出片，18,149★，24h +550，v1.6.3）、<a href="https://github.com/kajisho5/ffmpeg-skill">ffmpeg-skill</a>（剪辑技能，12,305★，24h +400，v4.27.0 今晨）、<a href="https://github.com/heygen-com/hyperframes">hyperframes</a>（渲染内核，92,114★，24h +575，24h 新开 44 PR）——三层全在、全部日更，autoclip 是中文团队的本地优先方案。抖音 / 小红书 / 视频号的字幕规范与竖屏偏好仍是明确差异位。</div>
+  <div class="trend"><b>⑥ 周日形态 + 三榜零更替第三天 + 中文 8 席结构性在场</b>
+  日榜 16 项第十日零更替、周榜 15 项第二日零更替、月榜 19 项第五日零更替，三榜去重 44 项与昨日一致。日榜 14 跌 2 升、周榜 13 跌 2 升、月榜 11 跌 8 升——周末整固形态。中文 / 华人团队 8 席：日榜 4（CLI-Anything / minimind / Ghost-Downloader-3 / autoclip）+ 周榜 2（open-code-review / univer）+ 月榜 2（dsh / DeepTutor）。Ghost-Downloader-3 今日破 2 万（20,523★）；univer 24h 仅 +26 是 44 项最低，周榜位置危险。新项目进榜仍需事件驱动——下一个可能的事件源是 nod / OpenMausBot 的新版本，或 app-store-compliance 这类「日增 +908」的项目冲进周榜。</div>
 </section>
 
 <section>
   <div class="sec-head"><h2>💡 开发者 / 创业机会</h2></div>
-  <div class="opp"><b>① 技能供应链治理（今日最直接的机会）</b> — instagram-agent-skill 今晨 404，意味着所有依赖它的 agent 工作流在无 notice 的情况下断了。技能生态目前没有 npm / pip 级别的包管理：没有 lockfile、没有校验和、没有镜像、没有来源签名。做一个「技能包管理器」（pin 版本 + 本地镜像 + 来源证明 + 变更日志），或企业内部的「技能 registry」，是今天榜单直接给出的空白位。Claude-BugHunter 的「模式库 + 自检」思路可以反向用于审计 skill 本身。</div>
-  <div class="opp"><b>② Agent 版 issue triage（持续）</b> — 头部仓 open issues：magpie 5,360（0 PR）、t3code 3,885（三连升）、anthropics/skills 1,578、OpenMausBot 1,373（刚开始消化）、sure 1,182、astryx 808、firecrawl 834、cursor/plugins 712。OpenMausBot 今日「贡献者 +10、issue -55」证明工单是可以被消化的——用一个 agent 做去重 / 分类 / 自动复现 / 首次回复，按仓收费。</div>
-  <div class="opp"><b>③ 个人 agent 的「审批与审计层」</b> — nod 的「先问再做」、t3code 的「手机批准下一步」、OpenMausBot 的「虚拟机隔离」都在回答同一个问题：agent 替你操作真实网站时，谁来定边界、谁来看日志、出了错怎么回滚。面向企业 / 高净值个人的「agent 行为策略 + 审计 + 回滚」中间件仍是空位。</div>
-  <div class="opp"><b>④ 企业级代码审查的「私有化 + 国内 DevOps 集成」位（持续）</b> — open-code-review 周增二连升，证明企业想要「代码不出域」的 AI 审查，但它目前只做审查本身。与极狐 GitLab / 禅道 / 云效等国内流水线的开箱集成、审查结果的合规归档、多模型比价路由，都是中小企业愿意付费的空位。</div>
-  <div class="opp"><b>⑤ AI 视频工具链的中文平台特化（持续）</b> — autoclip（一键出片，17,599★）、ffmpeg-skill（剪辑技能，7 日 95 PR）、hyperframes（渲染内核，91,539★）三层齐备且全部活跃推送。抖音 / 小红书 / 视频号的字幕规范、竖屏取景偏好、发布文案与平台合规审查仍是明确差异位。</div>
-  <div class="opp">⚠️ <b>风险提示</b> — instagram-agent-skill 账号与仓库今晨 404（依赖它的工作流已断）；CLI-Anything 默认分支停在 09-22（67 天）、连续 8 日无 push、7 日 55 PR 零合并；superpowers 主干停在 11-03（25 天）；anthropics/skills 停推 12 天；security-audit-skill 停更 74 天、月增八连降；hallmark 停更 17 天、月增最大跌幅；magpie open issues 五连恶化 5,360 且 0 PR；dsh 月增三连降且免费车道处于 ToS 灰区；Claude-BugHunter 24h 净增 +1,581→+1,492 回落、贡献者停滞。评估项目请把「最近 push（看默认分支）+ 贡献者增速 + issue 健康度 + star 获取机制」置于 star 总数之前。</div>
+  <div class="opp"><b>① 「合规即技能」是今天榜单给出的新品类（今日最直接的机会）</b> — <a href="https://github.com/mjmirza/app-store-compliance">app-store-compliance</a> 日增 +908（+71%）、8,631★、仅 10 位贡献者，做的是：128 个拒审模式 → 机器可读规则 → 提交前扫描 guard → AI coding agent 的 hook（每次 submit 前自动拦）。它证明「合规知识 + 可执行 guard + agent hook」是一个可复制的产品形态：小程序审核规则、广告法合规、GDPR / CCPA、数据出境、欧盟 AI Act deadline 追踪——每一个都是「规则库订阅 + CI 集成」的付费点。</div>
+  <div class="opp"><b>② 技能供应链治理（持续，今日有反转）</b> — instagram-agent-skill 404 → 16 小时内恢复，说明「404 ≠ 永久丢失」，但也说明「依赖的可用性不受你控制」。技能生态仍没有 npm / pip 级别的包管理：没有 lockfile、没有校验和、没有镜像、没有来源签名。做一个「技能包管理器」（pin 版本 + 本地镜像 + 来源证明 + 变更日志），或企业内部的「技能 registry」，空位不变。</div>
+  <div class="opp"><b>③ Agent 版 issue triage（持续）</b> — 头部仓 open issues：magpie 5,441（0 PR）、t3code 3,894（增速骤减）、OpenMausBot 1,486（+113）、openvino 1,225、sure 1,194、astryx 823、firecrawl 843、cursor/plugins 712（止升）。magpie 的「100+ commits / 0 PR」是社区参与缺失的极端案例——用一个 agent 做去重 / 分类 / 自动复现 / 首次回复，按仓收费。</div>
+  <div class="opp"><b>④ 个人 agent 的「审批与审计层」（持续，本周信号加强）</b> — nod 周增二连升 +271、「行动前先问你」；t3code 的「手机批准下一步」；OpenMausBot 的「虚拟机隔离」——三条路线都在回答同一个问题：agent 替你操作真实网站时，谁来定边界、谁来看日志、出了错怎么回滚。面向企业 / 高净值个人的「agent 行为策略 + 审计 + 回滚」中间件仍是空位。</div>
+  <div class="opp"><b>⑤ 企业级代码审查的「私有化 + 国内 DevOps 集成」位（持续，需盯周一）</b> — open-code-review 周增三连升后首次回落（-218）、3 日无 push，但企业想要「代码不出域」的 AI 审查这个需求没变。与极狐 GitLab / 禅道 / 云效等国内流水线的开箱集成、审查结果的合规归档、多模型比价路由，仍是中小企业愿意付费的空位。</div>
+  <div class="opp"><b>⑥ AI 视频工具链的中文平台特化（持续）</b> — autoclip（18,149★）、ffmpeg-skill（12,305★，v4.27.0）、hyperframes（92,114★）三层齐备且今日全部推送。抖音 / 小红书 / 视频号的字幕规范、竖屏取景偏好、发布文案与平台合规审查仍是明确差异位。</div>
+  <div class="opp">⚠️ <b>风险提示</b> — instagram-agent-skill 昨日 404 今晨恢复（中断不到 16 小时、原因不可确认，依赖它的工作流仍暴露在同类风险下）；CLI-Anything 连续 9 日无 push、默认分支停在 09-22（68 天）、7 日 52 PR 零合并；superpowers 主干停在 11-04（25 天）；anthropics/skills 停推 13 天；security-audit-skill 停更 75 天、月增四连降；hallmark 停更 18 天、月增 -1,764；magpie open issues 六连恶化 5,441 且 7 日 0 PR；dsh 月增四连降、点星解锁机制 + 免费车道 ToS 灰区；DeepTutor 月增 -2,175 全场最大跌幅、7 日仅 6 commits；Claude-BugHunter 24h 净增三连降 +1,249、贡献者 21 人停滞。评估项目请把「最近 push（看默认分支）+ 贡献者增速 + issue 健康度 + star 获取机制」置于 star 总数之前。</div>
 </section>
 
 <section>
   <div class="sec-head"><h2>🎯 今日最终结论</h2></div>
   <div class="final">
     <div class="qa"><span class="q">当前最火的项目是什么？</span><br>
-    elementalsouls/Claude-BugHunter——日榜九连霸、总星 26,115、月增 +20,246 仍在加速；日榜口径四连降后首次回升（+11），但 24h 净增 +1,581→+1,492 继续回落。真正的信号是 fork 24h +181 快于 star——「在用」多于「在看」。若论隐形冠军：t3code 月增八连涨 +51,428、总星 82,205，但 24h 净增四连降 +1,228、issue 三连升 3,885。</div>
+    elementalsouls/Claude-BugHunter——日榜十连霸、总星 27,364、月增 +21,662 仍在加速（月榜 Top 10 唯一加速项）；但日榜口径 -241 回落、24h 净增 +1,492→+1,249 三连降。真正的信号是今晨恢复 push、7 日 PR +14、fork +158 与 star 同步——热度在退、工程在回暖。若论隐形冠军：t3code 月增九连涨 +52,086、总星 83,009，但 24h 净增 +804 五连降、issue 3,894 增速骤减；superpowers 总星 329,159 是全场最高、24h +833 第二高，但主干 25 天不动。</div>
     <div class="qa"><span class="q">当前最值得长期关注的项目是什么？</span><br>
-    t3code（「管 agent」的长期品类，高压增长期第三天）、alibaba/open-code-review（企业落地确定性最高的 AI 代码审查，周增二连升）、anthropics/skills（201K 标准锚点，但停推 12 天）。本周新增一位：n8n-io/nod——「agent 自己有电脑」路线里最务实的产品定义，周增 +259 加速。</div>
+    t3code（「管 agent」的长期品类，高压增长期第五天，看 issue 是否见顶）、alibaba/open-code-review（企业落地确定性最高的 AI 代码审查，周增回落 + 3 日无 push 需盯周一）、anthropics/skills（20.2 万星标准锚点，停推 13 天）。本周信号最强的一位：n8n-io/nod——「agent 自带电脑 + 行动前先问」路线里最务实的产品定义，周增二连升 +271、24h +540。</div>
     <div class="qa"><span class="q">如果只能研究一个项目应该研究哪个？</span><br>
-    理解生态选 t3code（看它如何处理 3,885 个 issue 与 1,407 位贡献者的协作）；落地见效选 open-code-review（配一个模型端点跑一个真实 PR 即可验证）；观察下一个品类选 nod（个人 agent 的「先问再做」权限模型）。</div>
+    理解生态选 t3code（看它如何处理 3,894 个 issue 与 1,439 位贡献者的协作，以及 issue 增速从 +57 到 +9 发生了什么）；落地见效选 open-code-review（配一个模型端点跑一个真实 PR 即可验证）；观察下一个品类选 nod（个人 agent 的「先问再做」权限模型，入场四天连续加速）；找产品机会选 app-store-compliance（「合规即技能」的可复制形态，日增 +908）。</div>
     <div class="qa"><span class="q">最近最值得关注的技术趋势是什么？</span><br>
-    主线有三条：① 技能仓的供应链风险从担忧变成事实——instagram-agent-skill 今晨 404，月榜仍在导流；「star 存量 ≠ 可用性」，技能生态需要自己的包管理；② 「agent 运行时」层正在被填满——t3code（控制面）与 nod（agent 自带电脑）两条路线分叉；③ 高增长仓的工单压力分化——OpenMausBot / sure 开始消化，t3code / magpie 仍在恶化。跟踪建议：盯住 BugHunter 24h 净增周末后是否回升、t3code issue 存量是否见顶、CLI-Anything 是否恢复 push、nod 入场首周走势、obsidian-skills 是否在周榜停留、以及是否还有停更仓步 instagram-agent-skill 后尘。</div>
+    主线有三条：① Agent Skills 是第一形态——44 项里至少 17 个技能仓，覆盖安全 / 设计 / 研究 / 视频 / 合规，但供应链脆弱性今日从「断线」变「重连」后问题依旧；② 「agent 运行时」层正在被填满——t3code（控制面）/ nod（自带电脑）/ OpenMausBot（沙箱）三条路线分叉，nod 是本周唯一连续加速项；③ 高增长仓的工单压力分化——magpie 5,441 / 0 PR 的黑洞 vs plannotator / DeepTutor 的消化，t3code issue 增速骤减可能是见顶信号。跟踪建议：盯住 BugHunter 周一 24h 净增是否回升、open-code-review 是否恢复 push、nod 能否保持加速第三天、t3code issue 存量是否见顶、app-store-compliance 能否冲进周榜、以及 instagram-agent-skill 的 404 是否会再发生。</div>
   </div>
 </section>
 
 <div class="foot">
-  数据来源：GitHub Trending（daily / weekly / monthly）2026-11-28 上午抓取；star / fork / issues / 贡献者数（含匿名口径）/ 时间戳经 GitHub REST API 逐项核实（44/44，instagram-agent-skill 的贡献者数因仓库 404 无法确认）。「为什么火」「长期潜力」「机会判断」为基于数据的分析判断，已与事实分开表述；无法核实处均已标注（如 GitHub 榜单内部排序算法不透明，位次与增量排序不一致；「24h 净增」为昨日与今日 API 总星差值口径，仅有昨日基数的 30 项可计算；instagram-agent-skill 404 的原因无法确认——删除、封禁、私密画像三者不可区分，改名因无 301 重定向已排除，09:26 仍返回 ★9,881、09:30 起 404 为本地观测时间；dsh-our-free-model open issues 今日 API 为 86、昨日报告记 239，差异原因无法确认；CLI-Anything 默认分支 main 最近提交 09-22 经 API 复核；nod 的「research preview」与平台支持范围为其 README 自述；周六日榜 12/16 回落属大盘形态，不构成对单个项目基本面的判断）。<br>
-  历史日报：<a href="https://xiaofei68.github.io/github-trending-daily/2026-11-27.html">11-27</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-26.html">11-26</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-25.html">11-25</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-24.html">11-24</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-23.html">11-23</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-22.html">11-22</a><br>
+  数据来源：GitHub Trending（daily / weekly / monthly）2026-11-29 上午抓取；star / fork / issues / 贡献者数（含匿名口径）/ 时间戳经 GitHub REST API 逐项核实（44/44，含昨日 404 的 instagram-agent-skill 今日恢复）。「为什么火」「长期潜力」「机会判断」为基于数据的分析判断，已与事实分开表述；无法核实处均已标注（如 GitHub 榜单内部排序算法不透明，位次与增量排序不一致；「24h 净增」为昨日与今日 API 总星差值口径，仅有昨日基线的 44 项均可计算；instagram-agent-skill 昨日 404 的原因与恢复时刻均无法确认——事件流仅保留最近 100 条、最早一条为今日 01:01 北京时间，账号 / 仓库 / 事件流今日均正常；「N 天」按 UTC 日期差计算；7 日 PR / 新 issue 为 GitHub Search API 滚动窗口口径、与昨日报告的窗口不完全重合，故日环比仅作方向参考；commits 超过 100 条的标为「100+」；nod 的「research preview」与平台支持范围为其 README 自述；周日日榜 14/16 回落属大盘形态，不构成对单个项目基本面的判断）。<br>
+  历史日报：<a href="https://xiaofei68.github.io/github-trending-daily/2026-11-28.html">11-28</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-27.html">11-27</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-26.html">11-26</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-25.html">11-25</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-24.html">11-24</a> · <a href="https://xiaofei68.github.io/github-trending-daily/2026-11-23.html">11-23</a><br>
   由 Multica 自动化智能体「GitHub 开源情报分析员」生成 · 每日 09:15 更新
 </div>
 
